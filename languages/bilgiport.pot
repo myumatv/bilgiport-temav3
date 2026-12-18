@@ -1,0 +1,1861 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BilgiPort 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-19 00:00+0000\n"
+"X-Generator: bilgiport-build\n"
+"X-Domain: bilgiport\n"
+
+#: search.php:35
+msgid "%s sonuç bulundu"
+msgstr ""
+
+#: inc/template-tags.php:312
+msgid "%s önce"
+msgstr ""
+
+#: inc/uma-panel.php:761
+msgid "1) languages/bilgiport.pot dosyasını Poedit ile açın. 2) Hedef dili seçip çevirin ve bilgiport-{dil_kodu}.mo olarak kaydedin. 3) Alternatif olarak Loco Translate eklentisini kullanın."
+msgstr ""
+
+#: inc/uma-panel.php:393
+msgid "128×128 profil görseli yükleme (GIF/WebP/JXL) ve sosyal bağlantılar."
+msgstr ""
+
+#: inc/uma-panel.php:613
+msgid "404 hatalarında ya da içerik tipi adresleri değiştiğinde kullanın."
+msgstr ""
+
+#: 404.php:13
+msgid "404 — Madde bulunamadı"
+msgstr ""
+
+#: inc/uma-panel.php:574
+msgid "5–120 saniye (varsayılan 20). Taslaklar tarayıcıda saklanır."
+msgstr ""
+
+#: inc/uma-panel.php:470
+msgid "80–2000 arası (varsayılan 500)."
+msgstr ""
+
+#: inc/uma-panel.php:312
+msgid "?s= sorguları"
+msgstr ""
+
+#: inc/template-tags.php:962
+msgid "Akış hakkında"
+msgstr ""
+
+#: inc/template-tags.php:955
+msgid "Akış henüz boş. İlk gönderiyi editörle yazın!"
+msgstr ""
+
+#: single-bilgiport_status.php:21
+msgid "Akışa geri dön"
+msgstr ""
+
+#: page-templates/tpl-editor.php:253
+msgid "Alt simge"
+msgstr ""
+
+#: inc/rest-api.php:553
+msgid "Alternatif metin"
+msgstr ""
+
+#: page-templates/tpl-editor.php:195
+#: page-templates/tpl-editor.php:208
+msgid "Alıntı"
+msgstr ""
+
+#: page-templates/tpl-editor.php:403
+msgid "Alıntı bloğu"
+msgstr ""
+
+#: inc/uma-panel.php:494
+msgid "Amaç"
+msgstr ""
+
+#: inc/setup.php:367
+#: inc/template-tags.php:178
+msgid "Ana Sayfa"
+msgstr ""
+
+#: inc/template-tags.php:917
+msgid "Ana akış"
+msgstr ""
+
+#: header.php:44
+#: inc/setup.php:44
+msgid "Ana menü"
+msgstr ""
+
+#: 404.php:25
+#: page-templates/tpl-editor.php:29
+msgid "Ana sayfaya dön"
+msgstr ""
+
+#: page-templates/tpl-editor.php:407
+msgid "Anlaşıldı"
+msgstr ""
+
+#: front-page.php:65
+#: inc/template-tags.php:128
+#: inc/template-tags.php:188
+#: inc/template-tags.php:918
+msgid "Ansiklopedi"
+msgstr ""
+
+#: inc/uma-panel.php:269
+msgid "Ansiklopedi ana sayfası (Wikipedia/Grokipedia tarzı)"
+msgstr ""
+
+#: inc/customizer.php:48
+#: inc/uma-panel.php:419
+msgid "Ansiklopedi vurgusu"
+msgstr ""
+
+#: index.php:14
+msgid "Ansiklopedideki en güncel katkılar."
+msgstr ""
+
+#: front-page.php:70
+#: inc/template-tags.php:129
+#: searchform.php:18
+msgid "Ara"
+msgstr ""
+
+#: 404.php:14
+msgid "Aradığınız sayfa taşınmış, silinmiş ya da hiç var olmamış olabilir."
+msgstr ""
+
+#: inc/template-tags.php:189
+#: searchform.php:15
+msgid "Arama"
+msgstr ""
+
+#: header.php:61
+msgid "Arama formunu aç/kapat"
+msgstr ""
+
+#: inc/uma-panel.php:619
+msgid "Arama sayfası"
+msgstr ""
+
+#: inc/uma-panel.php:311
+msgid "Arama sonuçları (Brave tarzı)"
+msgstr ""
+
+#: inc/customizer.php:49
+#: inc/uma-panel.php:420
+msgid "Arama vurgusu"
+msgstr ""
+
+#: inc/setup.php:202
+msgid "Aranıyor…"
+msgstr ""
+
+#: inc/uma-panel.php:36
+#: inc/uma-panel.php:596
+msgid "Araçlar"
+msgstr ""
+
+#: inc/uma-panel.php:304
+msgid "Arşiv şablonu (/video, /foto, /sosyal, kategori/etiket)"
+msgstr ""
+
+#: front-page.php:50
+msgid "Açık, ortak ve herkese açık bilgi topluluğu — ansiklopedi maddeleri, video, serbest fotoğraflar ve sosyal akış bir arada."
+msgstr ""
+
+#: page-templates/tpl-editor.php:161
+msgid "Bağlantı"
+msgstr ""
+
+#: page-templates/tpl-editor.php:217
+msgid "Bağlantı (Ctrl+K)"
+msgstr ""
+
+#: inc/rest-api.php:533
+#: inc/rest-api.php:548
+#: page-templates/tpl-editor.php:377
+msgid "Bağlantı adresi"
+msgstr ""
+
+#: page-templates/tpl-editor.php:373
+msgid "Bağlantı ekle"
+msgstr ""
+
+#: inc/setup.php:200
+msgid "Bağlantı kopyalandı"
+msgstr ""
+
+#: inc/rest-api.php:549
+#: page-templates/tpl-editor.php:374
+msgid "Bağlantı metni"
+msgstr ""
+
+#: inc/template-tags.php:709
+msgid "Bağlantıyı kopyala"
+msgstr ""
+
+#: single-bilgiport_video.php:82
+msgid "Başka video yok."
+msgstr ""
+
+#: inc/rest-api.php:532
+#: page-templates/tpl-editor.php:87
+#: page-templates/tpl-editor.php:287
+msgid "Başlık"
+msgstr ""
+
+#: page-templates/tpl-editor.php:192
+#: page-templates/tpl-editor.php:395
+msgid "Başlık 2"
+msgstr ""
+
+#: page-templates/tpl-editor.php:193
+#: page-templates/tpl-editor.php:396
+msgid "Başlık 3"
+msgstr ""
+
+#: page-templates/tpl-editor.php:194
+msgid "Başlık 4"
+msgstr ""
+
+#: inc/rest-api.php:555
+msgid "Başlık gerekli."
+msgstr ""
+
+#: inc/rest-api.php:227
+msgid "Başlıksız içerik"
+msgstr ""
+
+#: page-templates/tpl-editor.php:288
+msgid "Belge başlığı…"
+msgstr ""
+
+#: page-templates/tpl-editor.php:268
+msgid "Belge gövdesi"
+msgstr ""
+
+#: inc/rest-api.php:557
+msgid "Belge temizlendi."
+msgstr ""
+
+#: inc/customizer.php:34
+msgid "Beş portal bölümünün vurgu renklerini ve yazım editörünü yapılandırın."
+msgstr ""
+
+#: inc/uma-panel.php:360
+msgid "BilgiPort %2$s etkin. Beş portal (ansiklopedi, arama, video, fotoğraf, sosyal) ve kendi yazım editörüyle geliyor."
+msgstr ""
+
+#: inc/customizer.php:33
+msgid "BilgiPort Ayarları"
+msgstr ""
+
+#: inc/profile.php:108
+msgid "BilgiPort yazar"
+msgstr ""
+
+#: front-page.php:48
+msgid "BilgiPort’a Hoş Geldiniz"
+msgstr ""
+
+#: searchform.php:14
+msgid "BilgiPort’ta ara…"
+msgstr ""
+
+#: front-page.php:161
+msgid "Biliyor musunuz?"
+msgstr ""
+
+#: page-templates/tpl-editor.php:168
+msgid "Biçim"
+msgstr ""
+
+#: page-templates/tpl-editor.php:170
+#: page-templates/tpl-editor.php:255
+msgid "Biçimlendirmeyi temizle"
+msgstr ""
+
+#: inc/uma-panel.php:768
+msgid "Boyut"
+msgstr ""
+
+#: archive.php:110
+msgid "Bu arşivde içerik yok."
+msgstr ""
+
+#: inc/uma-panel.php:749
+msgid "Bu dil için .mo yok"
+msgstr ""
+
+#: inc/rest-api.php:529
+#: page-templates/tpl-editor.php:126
+msgid "Bu görseli kullan"
+msgstr ""
+
+#: inc/rest-api.php:273
+msgid "Bu içeriği düzenleme yetkiniz yok."
+msgstr ""
+
+#: archive.php:76
+msgid "Bu kategoride fotoğraf yok."
+msgstr ""
+
+#: archive.php:37
+msgid "Bu kategoride video yok."
+msgstr ""
+
+#: inc/customizer.php:42
+#: inc/uma-panel.php:454
+msgid "Bölüm vurgu renkleri"
+msgstr ""
+
+#: inc/template-tags.php:594
+msgid "Büyüt"
+msgstr ""
+
+#: page-templates/tpl-editor.php:323
+msgid "CC BY 4.0 — Atıf gerekli"
+msgstr ""
+
+#: page-templates/tpl-editor.php:324
+msgid "CC BY-SA 4.0 — Atıf + benzer paylaşım"
+msgstr ""
+
+#: page-templates/tpl-editor.php:322
+msgid "CC0 — Kamu malı"
+msgstr ""
+
+#: inc/uma-panel.php:441
+#: searchform.php:23
+msgid "Canlı arama önerileri"
+msgstr ""
+
+#: inc/uma-panel.php:404
+msgid "Customizer"
+msgstr ""
+
+#: inc/uma-panel.php:626
+msgid "Demo içerik"
+msgstr ""
+
+#: inc/uma-panel.php:857
+msgid "Destekleniyor (GD/Imagick)"
+msgstr ""
+
+#: inc/uma-panel.php:857
+msgid "Desteklenmiyor"
+msgstr ""
+
+#: inc/uma-panel.php:755
+msgid "Dizge sayısı"
+msgstr ""
+
+#: inc/uma-panel.php:389
+msgid "Docs tarzı araç çubuğu, Markdown kısayolları, yerel taslak."
+msgstr ""
+
+#: inc/uma-panel.php:493
+#: inc/uma-panel.php:768
+#: page-templates/tpl-editor.php:142
+msgid "Dosya"
+msgstr ""
+
+#: inc/rest-api.php:526
+#: page-templates/tpl-editor.php:110
+#: page-templates/tpl-editor.php:112
+msgid "Dosya seç veya buraya sürükle"
+msgstr ""
+
+#: inc/uma-panel.php:496
+#: inc/uma-panel.php:871
+msgid "Durum"
+msgstr ""
+
+#: page-templates/tpl-editor.php:151
+msgid "Düzenle"
+msgstr ""
+
+#: page-templates/tpl-editor.php:182
+msgid "Düzenleyici görünümü"
+msgstr ""
+
+#: front-page.php:90
+#: header.php:70
+#: inc/setup.php:372
+#: inc/template-tags.php:133
+#: inc/template-tags.php:193
+#: inc/template-tags.php:345
+#: inc/uma-panel.php:35
+#: inc/uma-panel.php:542
+msgid "Editör"
+msgstr ""
+
+#: inc/customizer.php:53
+#: inc/uma-panel.php:424
+msgid "Editör vurgusu"
+msgstr ""
+
+#: single-bilgiport_status.php:28
+#: single.php:61
+msgid "Editörde düzenle"
+msgstr ""
+
+#: page-templates/tpl-gallery.php:49
+msgid "Editörde fotoğraf ekle"
+msgstr ""
+
+#: inc/template-tags.php:932
+msgid "Editörde gönderi yaz"
+msgstr ""
+
+#: index.php:31
+msgid "Editörde ilk maddeyi yaz"
+msgstr ""
+
+#: front-page.php:199
+msgid "Editörde madde yaz"
+msgstr ""
+
+#: page-templates/tpl-videos.php:49
+msgid "Editörde video ekle"
+msgstr ""
+
+#: inc/template-tags.php:922
+msgid "Editörde yaz"
+msgstr ""
+
+#: page-templates/tpl-editor.php:28
+msgid "Editörü kullanmak için katkıda bulunan düzeyinde bir hesaba ihtiyacınız var. Lütfen site yöneticisiyle iletişime geçin."
+msgstr ""
+
+#: inc/rest-api.php:550
+#: page-templates/tpl-editor.php:158
+#: page-templates/tpl-editor.php:382
+msgid "Ekle"
+msgstr ""
+
+#: inc/uma-panel.php:37
+#: inc/uma-panel.php:653
+#: inc/uma-panel.php:682
+msgid "Eklenti"
+msgstr ""
+
+#: inc/uma-panel.php:700
+msgid "Eklenti yönetimine git"
+msgstr ""
+
+#: inc/uma-panel.php:320
+msgid "Eksik"
+msgstr ""
+
+#: search.php:100
+msgid "Etiket yok."
+msgstr ""
+
+#: page-templates/tpl-editor.php:305
+msgid "Etiketler"
+msgstr ""
+
+#: inc/uma-panel.php:320
+msgid "Etkin"
+msgstr ""
+
+#: inc/uma-panel.php:854
+msgid "Etkin (https)"
+msgstr ""
+
+#: inc/uma-panel.php:854
+msgid "Etkin değil (http)"
+msgstr ""
+
+#: inc/uma-panel.php:660
+#: inc/uma-panel.php:864
+msgid "Etkin eklenti sayısı"
+msgstr ""
+
+#: inc/uma-panel.php:679
+msgid "Etkin eklentiler"
+msgstr ""
+
+#: search.php:79
+msgid "Farklı anahtar kelimeler deneyin veya portallara göz atın."
+msgstr ""
+
+#: inc/post-types.php:107
+msgid "Foto Kategorileri"
+msgstr ""
+
+#: inc/post-types.php:105
+msgid "Foto kategorileri"
+msgstr ""
+
+#: inc/post-types.php:106
+msgid "Foto kategorisi"
+msgstr ""
+
+#: inc/post-types.php:74
+#: inc/rest-api.php:393
+#: inc/template-tags.php:277
+#: page-templates/tpl-editor.php:295
+msgid "Fotoğraf"
+msgstr ""
+
+#: inc/post-types.php:80
+msgid "Fotoğraf ara"
+msgstr ""
+
+#: inc/post-types.php:81
+msgid "Fotoğraf bulunamadı."
+msgstr ""
+
+#: inc/uma-panel.php:291
+msgid "Fotoğraf içerik tipi"
+msgstr ""
+
+#: page-templates/tpl-editor.php:320
+msgid "Fotoğraf lisansı"
+msgstr ""
+
+#: inc/uma-panel.php:621
+msgid "Fotoğraf portalı"
+msgstr ""
+
+#: inc/uma-panel.php:332
+msgid "Fotoğraf portalı sayfa şablonu (yedek)"
+msgstr ""
+
+#: front-page.php:80
+#: inc/post-types.php:73
+#: inc/post-types.php:83
+#: inc/setup.php:369
+#: inc/template-tags.php:131
+#: inc/template-tags.php:191
+#: inc/template-tags.php:920
+msgid "Fotoğraflar"
+msgstr ""
+
+#: inc/post-types.php:77
+msgid "Fotoğrafı düzenle"
+msgstr ""
+
+#: inc/post-types.php:79
+msgid "Fotoğrafı görüntüle"
+msgstr ""
+
+#: inc/rest-api.php:525
+msgid "GIF animasyonlu değil veya bozuk."
+msgstr ""
+
+#: inc/profile.php:451
+#: inc/rest-api.php:524
+msgid "GIF dosyası animasyonlu değil."
+msgstr ""
+
+#: inc/profile.php:443
+msgid "GIF dosyası bozuk veya okunamıyor."
+msgstr ""
+
+#: page-templates/tpl-gallery.php:48
+msgid "Galeri henüz boş. İlk fotoğrafı editörle ekleyin!"
+msgstr ""
+
+#: inc/customizer.php:51
+#: inc/uma-panel.php:422
+msgid "Galeri vurgusu"
+msgstr ""
+
+#: front-page.php:201
+msgid "Galeriye göz at"
+msgstr ""
+
+#: page-templates/tpl-editor.php:153
+#: page-templates/tpl-editor.php:261
+msgid "Geri al"
+msgstr ""
+
+#: inc/rest-api.php:545
+msgid "Geri yükle"
+msgstr ""
+
+#: inc/rest-api.php:214
+msgid "Geçersiz içerik türü."
+msgstr ""
+
+#: inc/template-tags.php:936
+#: page-templates/tpl-editor.php:18
+msgid "Giriş yap"
+msgstr ""
+
+#: inc/template-tags.php:129
+msgid "Gizlilik odaklı arama"
+msgstr ""
+
+#: front-page.php:71
+msgid "Gizlilik odaklı, izlemesiz arama"
+msgstr ""
+
+#: search.php:20
+msgid "Gizliliğe saygılı arama — izleme yok, profil yok, reklam yok."
+msgstr ""
+
+#: inc/template-tags.php:859
+msgid "Gömülü video oynatıcı"
+msgstr ""
+
+#: inc/post-types.php:125
+#: inc/template-tags.php:278
+msgid "Gönderi"
+msgstr ""
+
+#: inc/rest-api.php:394
+#: page-templates/tpl-editor.php:296
+msgid "Gönderi (sosyal akış)"
+msgstr ""
+
+#: inc/post-types.php:131
+msgid "Gönderi ara"
+msgstr ""
+
+#: inc/post-types.php:132
+msgid "Gönderi bulunamadı."
+msgstr ""
+
+#: inc/template-tags.php:898
+msgid "Gönderi gezinme"
+msgstr ""
+
+#: inc/profile.php:292
+msgid "Gönderilecek görsel bulunamadı."
+msgstr ""
+
+#: inc/template-tags.php:963
+msgid "Gönderiler yönetici tarafından yayınlanır; ziyaretçiler akışı okur ve bağlantıları paylaşabilir."
+msgstr ""
+
+#: inc/post-types.php:128
+msgid "Gönderiyi düzenle"
+msgstr ""
+
+#: inc/post-types.php:130
+msgid "Gönderiyi görüntüle"
+msgstr ""
+
+#: page-templates/tpl-editor.php:183
+msgid "Görsel"
+msgstr ""
+
+#: page-templates/tpl-editor.php:160
+msgid "Görsel (ortam)"
+msgstr ""
+
+#: inc/rest-api.php:552
+msgid "Görsel adresi"
+msgstr ""
+
+#: inc/profile.php:462
+msgid "Görsel boyutu okunamadı; tam 128×128 px olmalıdır."
+msgstr ""
+
+#: inc/profile.php:320
+msgid "Görsel dosyası sunucuda bulunamadı."
+msgstr ""
+
+#: inc/rest-api.php:521
+msgid "Görsel kaldırılamadı."
+msgstr ""
+
+#: inc/rest-api.php:523
+msgid "Görsel tam olarak 128×128 piksel olmalıdır."
+msgstr ""
+
+#: inc/profile.php:472
+msgid "Görsel tam olarak 128×128 px olmalıdır (gelen: %1$d×%2$d px)."
+msgstr ""
+
+#: page-templates/tpl-editor.php:68
+msgid "Görsel yükleme için ortam yükleme yetkisi gerekir."
+msgstr ""
+
+#: inc/profile.php:344
+msgid "Görsel yüklenemedi (dosya hatası)."
+msgstr ""
+
+#: inc/profile.php:370
+msgid "Görsel yüklenemedi."
+msgstr ""
+
+#: inc/rest-api.php:518
+msgid "Görsel yükleniyor…"
+msgstr ""
+
+#: archive.php:58
+#: page-templates/tpl-gallery.php:55
+msgid "Görsel önizleme"
+msgstr ""
+
+#: inc/rest-api.php:516
+msgid "Görseli değiştir"
+msgstr ""
+
+#: inc/rest-api.php:517
+#: page-templates/tpl-editor.php:65
+msgid "Görseli kaldır"
+msgstr ""
+
+#: front-page.php:98
+msgid "Günün maddesi"
+msgstr ""
+
+#: front-page.php:66
+msgid "Günün maddesi, kategoriler ve arşiv"
+msgstr ""
+
+#: inc/rest-api.php:559
+msgid "HTML dosyası indirildi."
+msgstr ""
+
+#: page-templates/tpl-editor.php:271
+msgid "HTML kaynağı"
+msgstr ""
+
+#: page-templates/tpl-editor.php:146
+msgid "HTML olarak indir"
+msgstr ""
+
+#: inc/post-types.php:159
+msgid "Hashtag Etiketleri"
+msgstr ""
+
+#: inc/post-types.php:158
+msgid "Hashtag etiketi"
+msgstr ""
+
+#: inc/post-types.php:157
+msgid "Hashtag etiketleri"
+msgstr ""
+
+#: front-page.php:154
+msgid "Henüz düzenlenmiş madde yok."
+msgstr ""
+
+#: index.php:30
+msgid "Henüz içerik yok."
+msgstr ""
+
+#: front-page.php:116
+msgid "Henüz madde yok. İlk maddeyi editörle yazmak tam size göre!"
+msgstr ""
+
+#: page-templates/tpl-videos.php:48
+msgid "Henüz video yok. İlk videoyu editörle ekleyin!"
+msgstr ""
+
+#: inc/uma-panel.php:32
+msgid "Hoşgeldiniz"
+msgstr ""
+
+#: front-page.php:196
+#: inc/uma-panel.php:617
+msgid "Hızlı bağlantılar"
+msgstr ""
+
+#: page-templates/tpl-editor.php:89
+#: page-templates/tpl-editor.php:336
+msgid "Kaldır"
+msgstr ""
+
+#: inc/uma-panel.php:598
+msgid "Kalıcı bağlantı yeniden yazma, hızlı bağlantılar ve demo içerik."
+msgstr ""
+
+#: inc/uma-panel.php:607
+msgid "Kalıcı bağlantılar"
+msgstr ""
+
+#: inc/uma-panel.php:602
+msgid "Kalıcı bağlantılar yeniden yazıldı."
+msgstr ""
+
+#: page-templates/tpl-editor.php:397
+msgid "Kalın metin"
+msgstr ""
+
+#: archive.php:59
+#: page-templates/tpl-editor.php:133
+#: page-templates/tpl-gallery.php:56
+msgid "Kapat"
+msgstr ""
+
+#: inc/rest-api.php:554
+msgid "Karakter sınırı aşıldı!"
+msgstr ""
+
+#: front-page.php:191
+msgid "Kategori bulunamadı."
+msgstr ""
+
+#: front-page.php:180
+#: page-templates/tpl-editor.php:301
+msgid "Kategoriler"
+msgstr ""
+
+#: front-page.php:76
+msgid "Kategorilere göre keşfet ve izle"
+msgstr ""
+
+#: inc/template-tags.php:347
+msgid "Katkıda bulunan"
+msgstr ""
+
+#: inc/rest-api.php:541
+msgid "Kaydedilemedi. Tekrar deneyin."
+msgstr ""
+
+#: inc/rest-api.php:540
+msgid "Kaydediliyor…"
+msgstr ""
+
+#: inc/rest-api.php:535
+msgid "Kaydet"
+msgstr ""
+
+#: page-templates/tpl-editor.php:20
+msgid "Kayıt ol"
+msgstr ""
+
+#: page-templates/tpl-editor.php:325
+#: page-templates/tpl-editor.php:325
+msgid "Kendi eserim"
+msgstr ""
+
+#: front-page.php:91
+msgid "Kendi yazım editörünle katkı ver"
+msgstr ""
+
+#: page-templates/tpl-editor.php:184
+msgid "Kod"
+msgstr ""
+
+#: page-templates/tpl-editor.php:254
+msgid "Kod (satır içi)"
+msgstr ""
+
+#: inc/setup.php:201
+msgid "Kopyalanamadı"
+msgstr ""
+
+#: inc/rest-api.php:560
+msgid "Kopyalandı"
+msgstr ""
+
+#: inc/uma-panel.php:377
+msgid "Koyu tema, izleme sayacı, gizlilik odaklı gömme."
+msgstr ""
+
+#: inc/uma-panel.php:856
+msgid "Kullanılabilir"
+msgstr ""
+
+#: inc/uma-panel.php:495
+msgid "Kullanım"
+msgstr ""
+
+#: front-page.php:175
+msgid "Kısa bilgiler için maddeler bekleniyor."
+msgstr ""
+
+#: inc/template-tags.php:274
+msgid "Madde"
+msgstr ""
+
+#: inc/rest-api.php:391
+#: page-templates/tpl-editor.php:293
+msgid "Madde (ansiklopedi)"
+msgstr ""
+
+#: page-templates/tpl-editor.php:202
+#: page-templates/tpl-editor.php:401
+msgid "Madde işaretli liste"
+msgstr ""
+
+#: inc/template-tags.php:133
+msgid "Madde yaz"
+msgstr ""
+
+#: page-templates/tpl-editor.php:16
+msgid "Madde, video, fotoğraf ve sosyal gönderilerini temanın kendi editörüyle yazmak için oturum açın."
+msgstr ""
+
+#: inc/template-tags.php:128
+msgid "Maddeler"
+msgstr ""
+
+#: front-page.php:110
+msgid "Maddenin tamamı"
+msgstr ""
+
+#: inc/uma-panel.php:855
+msgid "Maks. yükleme boyutu"
+msgstr ""
+
+#: page-templates/tpl-editor.php:171
+#: page-templates/tpl-editor.php:263
+#: page-templates/tpl-editor.php:388
+msgid "Markdown kısayolları"
+msgstr ""
+
+#: header.php:27
+msgid "Menüyü aç/kapat"
+msgstr ""
+
+#: inc/template-tags.php:334
+msgid "Misafir"
+msgstr ""
+
+#: inc/uma-panel.php:871
+msgid "Modül"
+msgstr ""
+
+#: inc/uma-panel.php:860
+msgid "MySQL/MariaDB"
+msgstr ""
+
+#: inc/uma-panel.php:759
+msgid "Nasıl çevrilir?"
+msgstr ""
+
+#: inc/uma-panel.php:397
+msgid "Noto Sans varsayılan yazı tipi; Inter, Aleo, Open Sans yedekleri."
+msgstr ""
+
+#: page-templates/tpl-editor.php:205
+#: page-templates/tpl-editor.php:402
+msgid "Numaralı liste"
+msgstr ""
+
+#: inc/template-tags.php:356
+#: page-templates/tpl-editor.php:50
+msgid "Onaylı yazar"
+msgstr ""
+
+#: inc/profile.php:111
+msgid "Onaylı yazar rozeti"
+msgstr ""
+
+#: page-templates/tpl-editor.php:213
+msgid "Ortala"
+msgstr ""
+
+#: inc/rest-api.php:527
+#: page-templates/tpl-editor.php:106
+msgid "Ortam Kütüphanesi"
+msgstr ""
+
+#: page-templates/tpl-editor.php:179
+msgid "Ortam ekle"
+msgstr ""
+
+#: page-templates/tpl-editor.php:123
+msgid "Ortam kütüphanesi yükleniyor…"
+msgstr ""
+
+#: inc/uma-panel.php:271
+#: inc/uma-panel.php:278
+#: inc/uma-panel.php:285
+#: inc/uma-panel.php:292
+#: inc/uma-panel.php:299
+#: inc/uma-panel.php:306
+#: inc/uma-panel.php:313
+msgid "Otomatik"
+msgstr ""
+
+#: inc/uma-panel.php:848
+msgid "PHP sürümü"
+msgstr ""
+
+#: inc/uma-panel.php:766
+msgid "Paket içi çeviri dosyaları"
+msgstr ""
+
+#: page-templates/tpl-editor.php:191
+msgid "Paragraf"
+msgstr ""
+
+#: page-templates/tpl-editor.php:190
+msgid "Paragraf biçimi"
+msgstr ""
+
+#: inc/uma-panel.php:381
+msgid "Pixabay tarzı masonry galeri, lightbox ve indirme."
+msgstr ""
+
+#: front-page.php:121
+msgid "Popüler maddeler"
+msgstr ""
+
+#: front-page.php:136
+msgid "Popüler maddeler için henüz veri yok."
+msgstr ""
+
+#: front-page.php:62
+#: header.php:77
+msgid "Portal sayfaları"
+msgstr ""
+
+#: search.php:106
+msgid "Portallar"
+msgstr ""
+
+#: page-templates/tpl-editor.php:43
+#: page-templates/tpl-editor.php:101
+msgid "Profil görseli"
+msgstr ""
+
+#: page-templates/tpl-editor.php:61
+msgid "Profil görseli ekle / değiştir"
+msgstr ""
+
+#: inc/rest-api.php:519
+msgid "Profil görseli güncellendi."
+msgstr ""
+
+#: inc/rest-api.php:520
+msgid "Profil görseli kaldırıldı."
+msgstr ""
+
+#: page-templates/tpl-editor.php:54
+msgid "Profil görseli: tam 128×128 px, animasyonlu GIF, WebP veya JPEG XL (.jxl / .jpxl)."
+msgstr ""
+
+#: inc/setup.php:371
+msgid "Rastgele Madde"
+msgstr ""
+
+#: 404.php:21
+#: front-page.php:198
+#: inc/uma-panel.php:406
+#: search.php:80
+msgid "Rastgele madde"
+msgstr ""
+
+#: archive.php:111
+msgid "Rastgele maddeye göz at"
+msgstr ""
+
+#: inc/uma-panel.php:860
+msgid "SQLite"
+msgstr ""
+
+#: inc/uma-panel.php:668
+msgid "SQLite desteği bulunamadı."
+msgstr ""
+
+#: inc/uma-panel.php:668
+msgid "SQLite desteği sunucuda kullanılabilir."
+msgstr ""
+
+#: inc/uma-panel.php:854
+msgid "SSL durumu"
+msgstr ""
+
+#: inc/template-tags.php:132
+msgid "Sade kart akışı"
+msgstr ""
+
+#: front-page.php:86
+msgid "Sade kart akışı — salt okunur"
+msgstr ""
+
+#: inc/uma-panel.php:385
+msgid "Salt okunur akış; sade kart görünümü, yazar hover kartları."
+msgstr ""
+
+#: page-templates/tpl-editor.php:400
+msgid "Satır içi kod"
+msgstr ""
+
+#: inc/template-tags.php:198
+#: inc/template-tags.php:275
+msgid "Sayfa"
+msgstr ""
+
+#: inc/uma-panel.php:319
+msgid "Sayfa henüz oluşturulmadı"
+msgstr ""
+
+#: inc/template-tags.php:250
+msgid "Sayfa yolu"
+msgstr ""
+
+#: inc/template-tags.php:781
+msgid "Sayfalama"
+msgstr ""
+
+#: page-templates/tpl-editor.php:214
+msgid "Sağa hizala"
+msgstr ""
+
+#: inc/template-tags.php:131
+msgid "Serbest görseller"
+msgstr ""
+
+#: inc/rest-api.php:334
+#: inc/template-tags.php:582
+#: page-templates/tpl-editor.php:326
+#: page-templates/tpl-editor.php:326
+#: single-bilgiport_photo.php:16
+msgid "Serbest lisans"
+msgstr ""
+
+#: page-templates/tpl-gallery.php:27
+msgid "Serbest lisanslı fotoğraflar — küçükten büyüğe kes, sitende ve projelerinde kullan."
+msgstr ""
+
+#: front-page.php:81
+msgid "Serbest lisanslı görsel galerisi"
+msgstr ""
+
+#: page-templates/tpl-editor.php:335
+msgid "Seç"
+msgstr ""
+
+#: inc/profile.php:310
+msgid "Seçilen görsel ortam kitaplığında bulunamadı."
+msgstr ""
+
+#: inc/uma-panel.php:39
+#: inc/uma-panel.php:402
+#: inc/uma-panel.php:830
+msgid "Sistem Raporu"
+msgstr ""
+
+#: inc/uma-panel.php:731
+msgid "Site dili"
+msgstr ""
+
+#: inc/uma-panel.php:270
+msgid "Site ön yüzü (Ayarlar > Okuma)"
+msgstr ""
+
+#: page-templates/tpl-editor.php:212
+msgid "Sola hizala"
+msgstr ""
+
+#: front-page.php:141
+msgid "Son düzenlemeler"
+msgstr ""
+
+#: index.php:13
+msgid "Son maddeler"
+msgstr ""
+
+#: inc/template-tags.php:765
+#: inc/template-tags.php:774
+#: inc/template-tags.php:900
+msgid "Sonraki"
+msgstr ""
+
+#: single-bilgiport_video.php:76
+msgid "Sonraki video →"
+msgstr ""
+
+#: page-templates/tpl-editor.php:392
+msgid "Sonuç"
+msgstr ""
+
+#: inc/setup.php:203
+#: search.php:78
+msgid "Sonuç bulunamadı"
+msgstr ""
+
+#: front-page.php:85
+#: inc/post-types.php:124
+#: inc/post-types.php:134
+#: inc/setup.php:370
+#: inc/template-tags.php:132
+#: inc/template-tags.php:192
+msgid "Sosyal"
+msgstr ""
+
+#: page-templates/tpl-editor.php:76
+msgid "Sosyal Bağlantılar"
+msgstr ""
+
+#: inc/rest-api.php:534
+#: page-templates/tpl-editor.php:80
+msgid "Sosyal bağlantı ekle"
+msgstr ""
+
+#: inc/rest-api.php:531
+msgid "Sosyal bağlantılar kaydedildi."
+msgstr ""
+
+#: page-templates/tpl-editor.php:95
+msgid "Sosyal bağlantıları kaydet"
+msgstr ""
+
+#: inc/template-tags.php:916
+msgid "Sosyal gezinme"
+msgstr ""
+
+#: inc/customizer.php:96
+#: inc/uma-panel.php:467
+msgid "Sosyal gönderi karakter sınırı"
+msgstr ""
+
+#: inc/customizer.php:81
+msgid "Sosyal gönderiler için karakter sınırı (Mastodon varsayılanı 500)."
+msgstr ""
+
+#: inc/rest-api.php:241
+msgid "Sosyal gönderisi %d karakteri aşamaz."
+msgstr ""
+
+#: inc/uma-panel.php:298
+msgid "Sosyal içerik tipi"
+msgstr ""
+
+#: inc/uma-panel.php:622
+msgid "Sosyal portal"
+msgstr ""
+
+#: inc/uma-panel.php:339
+msgid "Sosyal portal sayfa şablonu (yedek)"
+msgstr ""
+
+#: inc/customizer.php:52
+#: inc/uma-panel.php:423
+msgid "Sosyal vurgusu"
+msgstr ""
+
+#: inc/uma-panel.php:832
+msgid "Sunucu ve tema ortamının anlık durumu."
+msgstr ""
+
+#: inc/uma-panel.php:682
+msgid "Sürüm"
+msgstr ""
+
+#: page-templates/tpl-editor.php:163
+#: page-templates/tpl-editor.php:220
+msgid "Tablo (3×3)"
+msgstr ""
+
+#: inc/rest-api.php:530
+#: page-templates/tpl-editor.php:102
+msgid "Tam 128×128 px boyutunda olmalıdır; yalnızca animasyonlu GIF, WebP ve JPEG XL (.jxl / .jpxl) kabul edilir."
+msgstr ""
+
+#: single-bilgiport_photo.php:30
+msgid "Tam boyut indir"
+msgstr ""
+
+#: inc/rest-api.php:356
+msgid "Taslak kaydedildi."
+msgstr ""
+
+#: page-templates/tpl-editor.php:341
+msgid "Taslak kaydet"
+msgstr ""
+
+#: inc/uma-panel.php:290
+msgid "Tekil fotoğraf şablonu (tam boyut + lisans)"
+msgstr ""
+
+#: inc/uma-panel.php:276
+msgid "Tekil madde şablonu (içindekiler + önceki/sonraki)"
+msgstr ""
+
+#: inc/uma-panel.php:297
+msgid "Tekil sosyal gönderisi şablonu"
+msgstr ""
+
+#: inc/uma-panel.php:283
+msgid "Tekil video şablonu (koyu tema, youtube-nocookie)"
+msgstr ""
+
+#: inc/uma-panel.php:33
+#: inc/uma-panel.php:403
+#: inc/uma-panel.php:428
+msgid "Tema Ayarları"
+msgstr ""
+
+#: inc/uma-panel.php:38
+#: inc/uma-panel.php:724
+msgid "Tema Tercüme"
+msgstr ""
+
+#: inc/uma-panel.php:655
+msgid "Tema bağımsız çalışır; zorunlu eklenti yok. Etkin eklentiler ve öneriler aşağıda."
+msgstr ""
+
+#: inc/uma-panel.php:726
+msgid "Tema dizgeleri Türkçe yazılmıştır; İngilizce çeviri paketiyle gelir. Diğer diller için .po/.mo üretebilirsiniz."
+msgstr ""
+
+#: inc/uma-panel.php:869
+msgid "Tema modülleri"
+msgstr ""
+
+#: inc/uma-panel.php:863
+msgid "Tema sürümü"
+msgstr ""
+
+#: inc/uma-panel.php:674
+msgid "Tema tüm modülleriyle kendi içinde çalışır; ek eklenti gerekmez."
+msgstr ""
+
+#: inc/uma-panel.php:487
+msgid "Tema şablon dosyaları ve kullanım durumları. Sayfa şablonları Yaz > Sayfa > Şablon seçiminden atanır."
+msgstr ""
+
+#: footer.php:43
+msgid "Tüm Hakları Saklıdır."
+msgstr ""
+
+#: inc/post-types.php:135
+msgid "Tüm gönderiler"
+msgstr ""
+
+#: inc/setup.php:204
+msgid "Tüm sonuçları gör"
+msgstr ""
+
+#: inc/uma-panel.php:277
+msgid "Tüm standart yazılar"
+msgstr ""
+
+#: inc/uma-panel.php:22
+#: inc/uma-panel.php:23
+msgid "Uma Panel"
+msgstr ""
+
+#: inc/uma-panel.php:356
+msgid "Uma Panel — Hoşgeldiniz"
+msgstr ""
+
+#: inc/uma-panel.php:561
+msgid "Varsayılan boyut"
+msgstr ""
+
+#: inc/uma-panel.php:551
+msgid "Varsayılan yazı tipi"
+msgstr ""
+
+#: inc/rest-api.php:551
+#: page-templates/tpl-editor.php:368
+#: page-templates/tpl-editor.php:381
+msgid "Vazgeç"
+msgstr ""
+
+#: inc/uma-panel.php:859
+msgid "Veri tabanı"
+msgstr ""
+
+#: front-page.php:75
+#: inc/post-types.php:23
+#: inc/rest-api.php:392
+#: inc/setup.php:368
+#: inc/template-tags.php:130
+#: inc/template-tags.php:190
+#: inc/template-tags.php:276
+#: inc/template-tags.php:919
+#: page-templates/tpl-editor.php:294
+msgid "Video"
+msgstr ""
+
+#: inc/post-types.php:56
+msgid "Video Kategorileri"
+msgstr ""
+
+#: page-templates/tpl-editor.php:314
+msgid "Video adresi (YouTube/Vimeo)"
+msgstr ""
+
+#: inc/post-types.php:29
+msgid "Video ara"
+msgstr ""
+
+#: inc/post-types.php:30
+msgid "Video bulunamadı."
+msgstr ""
+
+#: inc/uma-panel.php:284
+msgid "Video içerik tipi"
+msgstr ""
+
+#: inc/post-types.php:54
+msgid "Video kategorileri"
+msgstr ""
+
+#: inc/post-types.php:55
+msgid "Video kategorisi"
+msgstr ""
+
+#: front-page.php:200
+msgid "Video keşfet"
+msgstr ""
+
+#: inc/uma-panel.php:620
+msgid "Video portalı"
+msgstr ""
+
+#: inc/uma-panel.php:325
+msgid "Video portalı sayfa şablonu (yedek)"
+msgstr ""
+
+#: inc/customizer.php:50
+#: inc/uma-panel.php:421
+msgid "Video vurgusu"
+msgstr ""
+
+#: inc/post-types.php:22
+#: inc/post-types.php:32
+msgid "Videolar"
+msgstr ""
+
+#: inc/post-types.php:26
+msgid "Videoyu düzenle"
+msgstr ""
+
+#: inc/post-types.php:28
+msgid "Videoyu görüntüle"
+msgstr ""
+
+#: page-templates/tpl-editor.php:306
+msgid "Virgülle ayırın: tarih, coğrafya…"
+msgstr ""
+
+#: page-templates/tpl-editor.php:250
+msgid "Vurgu rengi"
+msgstr ""
+
+#: inc/uma-panel.php:850
+msgid "WP bellek sınırı"
+msgstr ""
+
+#: inc/uma-panel.php:857
+msgid "WebP üretimi durumu"
+msgstr ""
+
+#: inc/uma-panel.php:369
+msgid "Wikipedia tarzı madde düzeni, içindekiler tablosu, rastgele madde bağlantısı."
+msgstr ""
+
+#: inc/uma-panel.php:632
+msgid "WordPress içe aktarıcı eklentisi etkin değil"
+msgstr ""
+
+#: inc/uma-panel.php:847
+msgid "WordPress sürümü"
+msgstr ""
+
+#: inc/profile.php:378
+#: inc/profile.php:432
+#: inc/rest-api.php:522
+msgid "Yalnızca animasyonlu GIF, WebP ve JPEG XL (.jxl / .jpxl) kabul edilir."
+msgstr ""
+
+#: page-templates/tpl-editor.php:162
+#: page-templates/tpl-editor.php:221
+#: page-templates/tpl-editor.php:404
+msgid "Yatay çizgi"
+msgstr ""
+
+#: page-templates/tpl-editor.php:285
+#: page-templates/tpl-editor.php:342
+msgid "Yayınla"
+msgstr ""
+
+#: inc/template-tags.php:346
+#: inc/template-tags.php:399
+msgid "Yazar"
+msgstr ""
+
+#: inc/uma-panel.php:445
+msgid "Yazar hover kartı (onaylı yazar rozeti, bilgi, web bağlantısı)"
+msgstr ""
+
+#: inc/profile.php:115
+msgid "Yazar hover kartında onaylı yazar simgesi görünsün."
+msgstr ""
+
+#: inc/uma-panel.php:373
+msgid "Yazarken anında öneri: REST tabanlı canlı arama paneli."
+msgstr ""
+
+#: page-templates/tpl-editor.php:389
+msgid "Yazarken otomatik dönüşür:"
+msgstr ""
+
+#: page-templates/tpl-editor.php:147
+msgid "Yazdır"
+msgstr ""
+
+#: page-templates/tpl-editor.php:239
+msgid "Yazı boyutu"
+msgstr ""
+
+#: page-templates/tpl-editor.php:249
+msgid "Yazı rengi"
+msgstr ""
+
+#: page-templates/tpl-editor.php:226
+msgid "Yazı tipi"
+msgstr ""
+
+#: inc/setup.php:327
+#: page-templates/tpl-editor.php:15
+msgid "Yazım Editörü"
+msgstr ""
+
+#: inc/uma-panel.php:318
+msgid "Yazım Editörü sayfa şablonu (Docs tarzı araç çubuğu)"
+msgstr ""
+
+#: inc/uma-panel.php:405
+msgid "Yazım Editörünü aç"
+msgstr ""
+
+#: inc/customizer.php:79
+msgid "Yazım editörü"
+msgstr ""
+
+#: inc/uma-panel.php:544
+msgid "Yazım editörünün varsayılan yazı tipi, boyutu ve yerel taslak aralığı."
+msgstr ""
+
+#: page-templates/tpl-editor.php:392
+msgid "Yazın"
+msgstr ""
+
+#: inc/uma-panel.php:327
+#: inc/uma-panel.php:334
+#: inc/uma-panel.php:341
+msgid "Yedek"
+msgstr ""
+
+#: inc/uma-panel.php:333
+msgid "Yedek: /foto arşivi etkin"
+msgstr ""
+
+#: inc/uma-panel.php:340
+msgid "Yedek: /sosyal arşivi etkin"
+msgstr ""
+
+#: inc/uma-panel.php:326
+msgid "Yedek: /video arşivi etkin"
+msgstr ""
+
+#: page-templates/tpl-editor.php:144
+msgid "Yeni belge"
+msgstr ""
+
+#: inc/post-types.php:75
+#: inc/post-types.php:78
+msgid "Yeni fotoğraf"
+msgstr ""
+
+#: inc/post-types.php:76
+msgid "Yeni fotoğraf ekle"
+msgstr ""
+
+#: inc/post-types.php:126
+#: inc/post-types.php:129
+msgid "Yeni gönderi"
+msgstr ""
+
+#: inc/post-types.php:127
+msgid "Yeni gönderi ekle"
+msgstr ""
+
+#: inc/post-types.php:24
+#: inc/post-types.php:27
+msgid "Yeni video"
+msgstr ""
+
+#: inc/post-types.php:25
+msgid "Yeni video ekle"
+msgstr ""
+
+#: inc/uma-panel.php:611
+msgid "Yeniden yaz (flush)"
+msgstr ""
+
+#: inc/uma-panel.php:571
+msgid "Yerel taslak aralığı (saniye)"
+msgstr ""
+
+#: inc/rest-api.php:558
+msgid "Yerel taslak bulunamadı."
+msgstr ""
+
+#: inc/rest-api.php:544
+msgid "Yerel taslak bulundu"
+msgstr ""
+
+#: page-templates/tpl-editor.php:280
+msgid "Yerel taslak hazır"
+msgstr ""
+
+#: inc/rest-api.php:547
+msgid "Yerel taslak kaydedildi"
+msgstr ""
+
+#: page-templates/tpl-editor.php:145
+msgid "Yerel taslağı geri yükle"
+msgstr ""
+
+#: page-templates/tpl-editor.php:27
+msgid "Yetkiniz yok"
+msgstr ""
+
+#: page-templates/tpl-editor.php:154
+#: page-templates/tpl-editor.php:262
+msgid "Yinele"
+msgstr ""
+
+#: inc/uma-panel.php:856
+msgid "Yok"
+msgstr ""
+
+#: inc/rest-api.php:546
+msgid "Yoksay"
+msgstr ""
+
+#: inc/template-tags.php:344
+msgid "Yönetici"
+msgstr ""
+
+#: inc/rest-api.php:528
+#: page-templates/tpl-editor.php:105
+msgid "Yükle"
+msgstr ""
+
+#: inc/uma-panel.php:738
+#: inc/uma-panel.php:879
+msgid "Yüklendi"
+msgstr ""
+
+#: inc/uma-panel.php:738
+#: inc/uma-panel.php:879
+msgid "Yüklenemedi"
+msgstr ""
+
+#: inc/uma-panel.php:856
+msgid "ZipArchive durumu"
+msgstr ""
+
+#: inc/uma-panel.php:628
+msgid "bilgiport-demo-icerik.xml dosyasını Araçlar > İçe Aktar > WordPress üzerinden içe aktarabilirsiniz."
+msgstr ""
+
+#: inc/template-tags.php:438
+msgid "dk okuma"
+msgstr ""
+
+#: front-page.php:149
+msgid "düzenlendi: %s"
+msgstr ""
+
+#: front-page.php:56
+msgid "fotoğraf"
+msgstr ""
+
+#: front-page.php:57
+msgid "gönderi"
+msgstr ""
+
+#: inc/template-tags.php:550
+#: single-bilgiport_video.php:41
+msgid "görüntüleme"
+msgstr ""
+
+#: inc/rest-api.php:543
+#: page-templates/tpl-editor.php:277
+msgid "karakter"
+msgstr ""
+
+#: front-page.php:58
+msgid "katkıda bulunan"
+msgstr ""
+
+#: inc/rest-api.php:542
+#: page-templates/tpl-editor.php:276
+msgid "kelime"
+msgstr ""
+
+#: front-page.php:54
+msgid "madde"
+msgstr ""
+
+#: front-page.php:55
+msgid "video"
+msgstr ""
+
+#: footer.php:17
+msgid "© %s"
+msgstr ""
+
+#: inc/uma-panel.php:743
+msgid "Çeviri dosyası"
+msgstr ""
+
+#: inc/uma-panel.php:735
+msgid "Çeviri yük durumu"
+msgstr ""
+
+#: inc/post-types.php:82
+msgid "Çöpte fotoğraf yok."
+msgstr ""
+
+#: inc/post-types.php:133
+msgid "Çöpte gönderi yok."
+msgstr ""
+
+#: inc/post-types.php:31
+msgid "Çöpte video yok."
+msgstr ""
+
+#: page-templates/tpl-editor.php:196
+msgid "Önceden biçimli"
+msgstr ""
+
+#: inc/template-tags.php:764
+#: inc/template-tags.php:773
+#: inc/template-tags.php:899
+msgid "Önceki"
+msgstr ""
+
+#: single-bilgiport_video.php:57
+msgid "Önceki / Sonraki"
+msgstr ""
+
+#: page-templates/tpl-editor.php:332
+msgid "Öne çıkan görsel"
+msgstr ""
+
+#: inc/rest-api.php:561
+msgid "Öne çıkan görsel seçildi"
+msgstr ""
+
+#: inc/uma-panel.php:673
+msgid "Öneri"
+msgstr ""
+
+#: page-templates/tpl-editor.php:164
+#: page-templates/tpl-editor.php:259
+#: page-templates/tpl-editor.php:351
+msgid "Özel karakterler"
+msgstr ""
+
+#: inc/uma-panel.php:430
+msgid "Özellik anahtarları, bölüm vurgu renkleri ve sosyal karakter sınırı. Customizer ile aynı değerler paylaşılır."
+msgstr ""
+
+#: inc/uma-panel.php:437
+msgid "Özellikler"
+msgstr ""
+
+#: page-templates/tpl-editor.php:309
+msgid "Özet"
+msgstr ""
+
+#: page-templates/tpl-editor.php:252
+msgid "Üst simge"
+msgstr ""
+
+#: page-templates/tpl-editor.php:399
+msgid "Üstü çizili"
+msgstr ""
+
+#: page-templates/tpl-editor.php:215
+msgid "İki yana yasla"
+msgstr ""
+
+#: search.php:86
+msgid "İlgili etiketler"
+msgstr ""
+
+#: archive.php:69
+#: page-templates/tpl-gallery.php:66
+msgid "İndir"
+msgstr ""
+
+#: page-templates/tpl-editor.php:310
+msgid "İsteğe bağlı kısa özet…"
+msgstr ""
+
+#: page-templates/tpl-editor.php:398
+msgid "İtalik metin"
+msgstr ""
+
+#: inc/template-tags.php:130
+msgid "İzle"
+msgstr ""
+
+#: page-templates/tpl-videos.php:27
+msgid "İzlemeye hazır videolar — kategori filtreleriyle keşfet. YouTube bağlantıları gizlilik odaklı (youtube-nocookie) olarak gömülür."
+msgstr ""
+
+#: inc/uma-panel.php:630
+msgid "İçe aktarıcüyü aç"
+msgstr ""
+
+#: inc/template-tags.php:281
+msgid "İçerik"
+msgstr ""
+
+#: inc/rest-api.php:556
+msgid "İçerik boş görünüyor."
+msgstr ""
+
+#: inc/rest-api.php:355
+msgid "İçerik incelemeye gönderildi."
+msgstr ""
+
+#: inc/uma-panel.php:305
+msgid "İçerik tipi arşivleri ve taksonomiler"
+msgstr ""
+
+#: page-templates/tpl-editor.php:291
+msgid "İçerik türü"
+msgstr ""
+
+#: inc/rest-api.php:353
+msgid "İçerik yayınlandı."
+msgstr ""
+
+#: inc/uma-panel.php:449
+msgid "İçeriklerde Önceki / Sonraki gezinmesi"
+msgstr ""
+
+#: header.php:21
+msgid "İçeriğe atla"
+msgstr ""
+
+#: single.php:34
+#: single.php:35
+msgid "İçindekiler"
+msgstr ""
+
+#: inc/rest-api.php:536
+msgid "İşlem başarısız. Tekrar deneyin."
+msgstr ""
+
+#: inc/uma-panel.php:34
+#: inc/uma-panel.php:485
+msgid "Şablonlar"
+msgstr ""
+
+#: single-bilgiport_video.php:67
+msgid "← Önceki video"
+msgstr ""

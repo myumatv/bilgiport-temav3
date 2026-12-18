@@ -1,0 +1,1287 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BilgiPort 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: bilgiport\n"
+
+msgid "%s sonuç bulundu"
+msgstr "%s results found"
+
+msgid "%s önce"
+msgstr "%s ago"
+
+msgid "1) languages/bilgiport.pot dosyasını Poedit ile açın. 2) Hedef dili seçip çevirin ve bilgiport-{dil_kodu}.mo olarak kaydedin. 3) Alternatif olarak Loco Translate eklentisini kullanın."
+msgstr "1) Open languages/bilgiport.pot with Poedit. 2) Pick the target language, translate and save as bilgiport-{locale}.mo. 3) Alternatively use the Loco Translate plugin."
+
+msgid "128×128 profil görseli yükleme (GIF/WebP/JXL) ve sosyal bağlantılar."
+msgstr "128×128 profile image upload (GIF/WebP/JXL) and social links."
+
+msgid "404 hatalarında ya da içerik tipi adresleri değiştiğinde kullanın."
+msgstr "Use this when you get 404 errors or post type addresses change."
+
+msgid "404 — Madde bulunamadı"
+msgstr "404 — Article not found"
+
+msgid "5–120 saniye (varsayılan 20). Taslaklar tarayıcıda saklanır."
+msgstr "5–120 seconds (default 20). Drafts are stored in the browser."
+
+msgid "80–2000 arası (varsayılan 500)."
+msgstr "Between 80–2000 (default 500)."
+
+msgid "?s= sorguları"
+msgstr "?s= queries"
+
+msgid "Akış hakkında"
+msgstr "About the feed"
+
+msgid "Akış henüz boş. İlk gönderiyi editörle yazın!"
+msgstr "The feed is empty. Write the first post with the editor!"
+
+msgid "Akışa geri dön"
+msgstr "Back to the feed"
+
+msgid "Alt simge"
+msgstr "Subscript"
+
+msgid "Alternatif metin"
+msgstr "Alt text"
+
+msgid "Alıntı"
+msgstr "Quote"
+
+msgid "Alıntı bloğu"
+msgstr "Blockquote"
+
+msgid "Amaç"
+msgstr "Purpose"
+
+msgid "Ana Sayfa"
+msgstr "Home"
+
+msgid "Ana akış"
+msgstr "Main feed"
+
+msgid "Ana menü"
+msgstr "Primary menu"
+
+msgid "Ana sayfaya dön"
+msgstr "Back to homepage"
+
+msgid "Anlaşıldı"
+msgstr "Got it"
+
+msgid "Ansiklopedi"
+msgstr "Encyclopedia"
+
+msgid "Ansiklopedi ana sayfası (Wikipedia/Grokipedia tarzı)"
+msgstr "Encyclopedia front page (Wikipedia/Grokipedia style)"
+
+msgid "Ansiklopedi vurgusu"
+msgstr "Encyclopedia accent"
+
+msgid "Ansiklopedideki en güncel katkılar."
+msgstr "The latest contributions to the encyclopedia."
+
+msgid "Ara"
+msgstr "Search"
+
+msgid "Aradığınız sayfa taşınmış, silinmiş ya da hiç var olmamış olabilir."
+msgstr "The page you are looking for may have been moved, deleted, or may have never existed."
+
+msgid "Arama"
+msgstr "Search"
+
+msgid "Arama formunu aç/kapat"
+msgstr "Toggle search form"
+
+msgid "Arama sayfası"
+msgstr "Search page"
+
+msgid "Arama sonuçları (Brave tarzı)"
+msgstr "Search results (Brave style)"
+
+msgid "Arama vurgusu"
+msgstr "Search accent"
+
+msgid "Aranıyor…"
+msgstr "Searching…"
+
+msgid "Araçlar"
+msgstr "Tools"
+
+msgid "Arşiv şablonu (/video, /foto, /sosyal, kategori/etiket)"
+msgstr "Archive template (/video, /foto, /sosyal, category/tag)"
+
+msgid "Açık, ortak ve herkese açık bilgi topluluğu — ansiklopedi maddeleri, video, serbest fotoğraflar ve sosyal akış bir arada."
+msgstr "An open, shared and public knowledge community — encyclopedia articles, video, free photos and a social feed together."
+
+msgid "Bağlantı"
+msgstr "Link"
+
+msgid "Bağlantı (Ctrl+K)"
+msgstr "Link (Ctrl+K)"
+
+msgid "Bağlantı adresi"
+msgstr "Link URL"
+
+msgid "Bağlantı ekle"
+msgstr "Add link"
+
+msgid "Bağlantı kopyalandı"
+msgstr "Link copied"
+
+msgid "Bağlantı metni"
+msgstr "Link text"
+
+msgid "Bağlantıyı kopyala"
+msgstr "Copy link"
+
+msgid "Başka video yok."
+msgstr "No other videos."
+
+msgid "Başlık"
+msgstr "Title"
+
+msgid "Başlık 2"
+msgstr "Heading 2"
+
+msgid "Başlık 3"
+msgstr "Heading 3"
+
+msgid "Başlık 4"
+msgstr "Heading 4"
+
+msgid "Başlık gerekli."
+msgstr "Title is required."
+
+msgid "Başlıksız içerik"
+msgstr "Untitled content"
+
+msgid "Belge başlığı…"
+msgstr "Document title…"
+
+msgid "Belge gövdesi"
+msgstr "Document body"
+
+msgid "Belge temizlendi."
+msgstr "Document cleared."
+
+msgid "Beş portal bölümünün vurgu renklerini ve yazım editörünü yapılandırın."
+msgstr "Configure the accent colors of the five portal sections and the writing editor."
+
+msgid "BilgiPort %2$s etkin. Beş portal (ansiklopedi, arama, video, fotoğraf, sosyal) ve kendi yazım editörüyle geliyor."
+msgstr "BilgiPort %2$s is active. It ships with five portals (encyclopedia, search, video, photos, social) and its own writing editor."
+
+msgid "BilgiPort Ayarları"
+msgstr "BilgiPort Settings"
+
+msgid "BilgiPort yazar"
+msgstr "BilgiPort author"
+
+msgid "BilgiPort’a Hoş Geldiniz"
+msgstr "Welcome to BilgiPort"
+
+msgid "BilgiPort’ta ara…"
+msgstr "Search BilgiPort…"
+
+msgid "Biliyor musunuz?"
+msgstr "Did you know?"
+
+msgid "Biçim"
+msgstr "Format"
+
+msgid "Biçimlendirmeyi temizle"
+msgstr "Clear formatting"
+
+msgid "Boyut"
+msgstr "Size"
+
+msgid "Bu arşivde içerik yok."
+msgstr "No content in this archive."
+
+msgid "Bu dil için .mo yok"
+msgstr "No .mo file for this language"
+
+msgid "Bu görseli kullan"
+msgstr "Use this image"
+
+msgid "Bu içeriği düzenleme yetkiniz yok."
+msgstr "You are not allowed to edit this content."
+
+msgid "Bu kategoride fotoğraf yok."
+msgstr "No photos in this category."
+
+msgid "Bu kategoride video yok."
+msgstr "No videos in this category."
+
+msgid "Bölüm vurgu renkleri"
+msgstr "Section accent colors"
+
+msgid "Büyüt"
+msgstr "Zoom in"
+
+msgid "CC BY 4.0 — Atıf gerekli"
+msgstr "CC BY 4.0 — Attribution required"
+
+msgid "CC BY-SA 4.0 — Atıf + benzer paylaşım"
+msgstr "CC BY-SA 4.0 — Attribution + share alike"
+
+msgid "CC0 — Kamu malı"
+msgstr "CC0 — Public domain"
+
+msgid "Canlı arama önerileri"
+msgstr "Live search suggestions"
+
+msgid "Customizer"
+msgstr "Customizer"
+
+msgid "Demo içerik"
+msgstr "Demo content"
+
+msgid "Destekleniyor (GD/Imagick)"
+msgstr "Supported (GD/Imagick)"
+
+msgid "Desteklenmiyor"
+msgstr "Not supported"
+
+msgid "Dizge sayısı"
+msgstr "String count"
+
+msgid "Docs tarzı araç çubuğu, Markdown kısayolları, yerel taslak."
+msgstr "Docs-style toolbar, Markdown shortcuts, local draft."
+
+msgid "Dosya"
+msgstr "File"
+
+msgid "Dosya seç veya buraya sürükle"
+msgstr "Choose a file or drag it here"
+
+msgid "Durum"
+msgstr "Status"
+
+msgid "Düzenle"
+msgstr "Edit"
+
+msgid "Düzenleyici görünümü"
+msgstr "Editor view"
+
+msgid "Editör"
+msgstr "Editor"
+
+msgid "Editör vurgusu"
+msgstr "Editor accent"
+
+msgid "Editörde düzenle"
+msgstr "Edit in editor"
+
+msgid "Editörde fotoğraf ekle"
+msgstr "Add a photo in the editor"
+
+msgid "Editörde gönderi yaz"
+msgstr "Write a post in the editor"
+
+msgid "Editörde ilk maddeyi yaz"
+msgstr "Write the first article in the editor"
+
+msgid "Editörde madde yaz"
+msgstr "Write an article in the editor"
+
+msgid "Editörde video ekle"
+msgstr "Add a video in the editor"
+
+msgid "Editörde yaz"
+msgstr "Write in editor"
+
+msgid "Editörü kullanmak için katkıda bulunan düzeyinde bir hesaba ihtiyacınız var. Lütfen site yöneticisiyle iletişime geçin."
+msgstr "You need a contributor-level account to use the editor. Please contact the site administrator."
+
+msgid "Ekle"
+msgstr "Insert"
+
+msgid "Eklenti"
+msgstr "Plugins"
+
+msgid "Eklenti yönetimine git"
+msgstr "Go to plugin management"
+
+msgid "Eksik"
+msgstr "Missing"
+
+msgid "Etiket yok."
+msgstr "No tags."
+
+msgid "Etiketler"
+msgstr "Tags"
+
+msgid "Etkin"
+msgstr "Active"
+
+msgid "Etkin (https)"
+msgstr "Enabled (https)"
+
+msgid "Etkin değil (http)"
+msgstr "Disabled (http)"
+
+msgid "Etkin eklenti sayısı"
+msgstr "Active plugin count"
+
+msgid "Etkin eklentiler"
+msgstr "Active plugins"
+
+msgid "Farklı anahtar kelimeler deneyin veya portallara göz atın."
+msgstr "Try different keywords or browse the portals."
+
+msgid "Foto Kategorileri"
+msgstr "Photo Categories"
+
+msgid "Foto kategorileri"
+msgstr "Photo categories"
+
+msgid "Foto kategorisi"
+msgstr "Photo category"
+
+msgid "Fotoğraf"
+msgstr "Photo"
+
+msgid "Fotoğraf ara"
+msgstr "Search photos"
+
+msgid "Fotoğraf bulunamadı."
+msgstr "No photos found."
+
+msgid "Fotoğraf içerik tipi"
+msgstr "Photo post type"
+
+msgid "Fotoğraf lisansı"
+msgstr "Photo license"
+
+msgid "Fotoğraf portalı"
+msgstr "Photo portal"
+
+msgid "Fotoğraf portalı sayfa şablonu (yedek)"
+msgstr "Photo portal page template (backup)"
+
+msgid "Fotoğraflar"
+msgstr "Photos"
+
+msgid "Fotoğrafı düzenle"
+msgstr "Edit photo"
+
+msgid "Fotoğrafı görüntüle"
+msgstr "View photo"
+
+msgid "GIF animasyonlu değil veya bozuk."
+msgstr "GIF is not animated or is corrupted."
+
+msgid "GIF dosyası animasyonlu değil."
+msgstr "The GIF file is not animated."
+
+msgid "GIF dosyası bozuk veya okunamıyor."
+msgstr "The GIF file is corrupted or unreadable."
+
+msgid "Galeri henüz boş. İlk fotoğrafı editörle ekleyin!"
+msgstr "The gallery is empty. Add the first photo with the editor!"
+
+msgid "Galeri vurgusu"
+msgstr "Gallery accent"
+
+msgid "Galeriye göz at"
+msgstr "Browse the gallery"
+
+msgid "Geri al"
+msgstr "Undo"
+
+msgid "Geri yükle"
+msgstr "Restore"
+
+msgid "Geçersiz içerik türü."
+msgstr "Invalid content type."
+
+msgid "Giriş yap"
+msgstr "Log in"
+
+msgid "Gizlilik odaklı arama"
+msgstr "Privacy-first search"
+
+msgid "Gizlilik odaklı, izlemesiz arama"
+msgstr "Privacy-first, tracking-free search"
+
+msgid "Gizliliğe saygılı arama — izleme yok, profil yok, reklam yok."
+msgstr "Privacy-respecting search — no tracking, no profiling, no ads."
+
+msgid "Gömülü video oynatıcı"
+msgstr "Embedded video player"
+
+msgid "Gönderi"
+msgstr "Post"
+
+msgid "Gönderi (sosyal akış)"
+msgstr "Post (social feed)"
+
+msgid "Gönderi ara"
+msgstr "Search posts"
+
+msgid "Gönderi bulunamadı."
+msgstr "No posts found."
+
+msgid "Gönderi gezinme"
+msgstr "Post navigation"
+
+msgid "Gönderilecek görsel bulunamadı."
+msgstr "No image to upload was found."
+
+msgid "Gönderiler yönetici tarafından yayınlanır; ziyaretçiler akışı okur ve bağlantıları paylaşabilir."
+msgstr "Posts are published by the administrator; visitors read the feed and can share links."
+
+msgid "Gönderiyi düzenle"
+msgstr "Edit post"
+
+msgid "Gönderiyi görüntüle"
+msgstr "View post"
+
+msgid "Görsel"
+msgstr "Visual"
+
+msgid "Görsel (ortam)"
+msgstr "Image (media)"
+
+msgid "Görsel adresi"
+msgstr "Image URL"
+
+msgid "Görsel boyutu okunamadı; tam 128×128 px olmalıdır."
+msgstr "Image size could not be read; it must be exactly 128×128 px."
+
+msgid "Görsel dosyası sunucuda bulunamadı."
+msgstr "The image file could not be found on the server."
+
+msgid "Görsel kaldırılamadı."
+msgstr "The image could not be removed."
+
+msgid "Görsel tam olarak 128×128 piksel olmalıdır."
+msgstr "The image must be exactly 128×128 pixels."
+
+msgid "Görsel tam olarak 128×128 px olmalıdır (gelen: %1$d×%2$d px)."
+msgstr "The image must be exactly 128×128 px (received: %1$d×%2$d px)."
+
+msgid "Görsel yükleme için ortam yükleme yetkisi gerekir."
+msgstr "Uploading images requires the media upload capability."
+
+msgid "Görsel yüklenemedi (dosya hatası)."
+msgstr "The image could not be uploaded (file error)."
+
+msgid "Görsel yüklenemedi."
+msgstr "The image could not be uploaded."
+
+msgid "Görsel yükleniyor…"
+msgstr "Uploading image…"
+
+msgid "Görsel önizleme"
+msgstr "Image preview"
+
+msgid "Görseli değiştir"
+msgstr "Change image"
+
+msgid "Görseli kaldır"
+msgstr "Remove image"
+
+msgid "Günün maddesi"
+msgstr "Featured article of the day"
+
+msgid "Günün maddesi, kategoriler ve arşiv"
+msgstr "Featured article, categories and archive"
+
+msgid "HTML dosyası indirildi."
+msgstr "HTML file downloaded."
+
+msgid "HTML kaynağı"
+msgstr "HTML source"
+
+msgid "HTML olarak indir"
+msgstr "Download as HTML"
+
+msgid "Hashtag Etiketleri"
+msgstr "Hashtag Tags"
+
+msgid "Hashtag etiketi"
+msgstr "Hashtag tag"
+
+msgid "Hashtag etiketleri"
+msgstr "Hashtag tags"
+
+msgid "Henüz düzenlenmiş madde yok."
+msgstr "No recently edited articles yet."
+
+msgid "Henüz içerik yok."
+msgstr "No content yet."
+
+msgid "Henüz madde yok. İlk maddeyi editörle yazmak tam size göre!"
+msgstr "No articles yet. Writing the first one with the editor is perfect for you!"
+
+msgid "Henüz video yok. İlk videoyu editörle ekleyin!"
+msgstr "No videos yet. Add the first one with the editor!"
+
+msgid "Hoşgeldiniz"
+msgstr "Welcome"
+
+msgid "Hızlı bağlantılar"
+msgstr "Quick links"
+
+msgid "Kaldır"
+msgstr "Remove"
+
+msgid "Kalıcı bağlantı yeniden yazma, hızlı bağlantılar ve demo içerik."
+msgstr "Permalink flushing, quick links and demo content."
+
+msgid "Kalıcı bağlantılar"
+msgstr "Permalinks"
+
+msgid "Kalıcı bağlantılar yeniden yazıldı."
+msgstr "Permalinks were flushed."
+
+msgid "Kalın metin"
+msgstr "Bold text"
+
+msgid "Kapat"
+msgstr "Close"
+
+msgid "Karakter sınırı aşıldı!"
+msgstr "Character limit exceeded!"
+
+msgid "Kategori bulunamadı."
+msgstr "No categories found."
+
+msgid "Kategoriler"
+msgstr "Categories"
+
+msgid "Kategorilere göre keşfet ve izle"
+msgstr "Discover and watch by category"
+
+msgid "Katkıda bulunan"
+msgstr "Contributor"
+
+msgid "Kaydedilemedi. Tekrar deneyin."
+msgstr "Could not save. Please try again."
+
+msgid "Kaydediliyor…"
+msgstr "Saving…"
+
+msgid "Kaydet"
+msgstr "Save"
+
+msgid "Kayıt ol"
+msgstr "Register"
+
+msgid "Kendi eserim"
+msgstr "My own work"
+
+msgid "Kendi yazım editörünle katkı ver"
+msgstr "Contribute with your own writing editor"
+
+msgid "Kod"
+msgstr "Code"
+
+msgid "Kod (satır içi)"
+msgstr "Code (inline)"
+
+msgid "Kopyalanamadı"
+msgstr "Could not copy"
+
+msgid "Kopyalandı"
+msgstr "Copied"
+
+msgid "Koyu tema, izleme sayacı, gizlilik odaklı gömme."
+msgstr "Dark theme, view counter, privacy-focused embeds."
+
+msgid "Kullanılabilir"
+msgstr "Available"
+
+msgid "Kullanım"
+msgstr "Usage"
+
+msgid "Kısa bilgiler için maddeler bekleniyor."
+msgstr "Articles are awaited for short facts."
+
+msgid "Madde"
+msgstr "Article"
+
+msgid "Madde (ansiklopedi)"
+msgstr "Article (encyclopedia)"
+
+msgid "Madde işaretli liste"
+msgstr "Bulleted list"
+
+msgid "Madde yaz"
+msgstr "Write article"
+
+msgid "Madde, video, fotoğraf ve sosyal gönderilerini temanın kendi editörüyle yazmak için oturum açın."
+msgstr "Log in to write articles, videos, photos and social posts with the theme's own editor."
+
+msgid "Maddeler"
+msgstr "Articles"
+
+msgid "Maddenin tamamı"
+msgstr "Read the full article"
+
+msgid "Maks. yükleme boyutu"
+msgstr "Max upload size"
+
+msgid "Markdown kısayolları"
+msgstr "Markdown shortcuts"
+
+msgid "Menüyü aç/kapat"
+msgstr "Toggle menu"
+
+msgid "Misafir"
+msgstr "Guest"
+
+msgid "Modül"
+msgstr "Module"
+
+msgid "MySQL/MariaDB"
+msgstr "MySQL/MariaDB"
+
+msgid "Nasıl çevrilir?"
+msgstr "How to translate?"
+
+msgid "Noto Sans varsayılan yazı tipi; Inter, Aleo, Open Sans yedekleri."
+msgstr "Noto Sans default font; Inter, Aleo, Open Sans fallbacks."
+
+msgid "Numaralı liste"
+msgstr "Numbered list"
+
+msgid "Onaylı yazar"
+msgstr "Verified author"
+
+msgid "Onaylı yazar rozeti"
+msgstr "Verified author badge"
+
+msgid "Ortala"
+msgstr "Center"
+
+msgid "Ortam Kütüphanesi"
+msgstr "Media Library"
+
+msgid "Ortam ekle"
+msgstr "Add media"
+
+msgid "Ortam kütüphanesi yükleniyor…"
+msgstr "Loading media library…"
+
+msgid "Otomatik"
+msgstr "Automatic"
+
+msgid "PHP sürümü"
+msgstr "PHP version"
+
+msgid "Paket içi çeviri dosyaları"
+msgstr "Translation files in the package"
+
+msgid "Paragraf"
+msgstr "Paragraph"
+
+msgid "Paragraf biçimi"
+msgstr "Paragraph format"
+
+msgid "Pixabay tarzı masonry galeri, lightbox ve indirme."
+msgstr "Pixabay-style masonry gallery, lightbox and download."
+
+msgid "Popüler maddeler"
+msgstr "Popular articles"
+
+msgid "Popüler maddeler için henüz veri yok."
+msgstr "No data for popular articles yet."
+
+msgid "Portal sayfaları"
+msgstr "Portal pages"
+
+msgid "Portallar"
+msgstr "Portals"
+
+msgid "Profil görseli"
+msgstr "Profile image"
+
+msgid "Profil görseli ekle / değiştir"
+msgstr "Add / change profile image"
+
+msgid "Profil görseli güncellendi."
+msgstr "Profile image updated."
+
+msgid "Profil görseli kaldırıldı."
+msgstr "Profile image removed."
+
+msgid "Profil görseli: tam 128×128 px, animasyonlu GIF, WebP veya JPEG XL (.jxl / .jpxl)."
+msgstr "Profile image: exactly 128×128 px, animated GIF, WebP or JPEG XL (.jxl / .jpxl)."
+
+msgid "Rastgele Madde"
+msgstr "Random Article"
+
+msgid "Rastgele madde"
+msgstr "Random article"
+
+msgid "Rastgele maddeye göz at"
+msgstr "Browse a random article"
+
+msgid "SQLite"
+msgstr "SQLite"
+
+msgid "SQLite desteği bulunamadı."
+msgstr "SQLite support not found."
+
+msgid "SQLite desteği sunucuda kullanılabilir."
+msgstr "SQLite support is available on the server."
+
+msgid "SSL durumu"
+msgstr "SSL status"
+
+msgid "Sade kart akışı"
+msgstr "Clean card feed"
+
+msgid "Sade kart akışı — salt okunur"
+msgstr "Clean card feed — read-only"
+
+msgid "Salt okunur akış; sade kart görünümü, yazar hover kartları."
+msgstr "Read-only feed; clean card layout, author hover cards."
+
+msgid "Satır içi kod"
+msgstr "Inline code"
+
+msgid "Sayfa"
+msgstr "Page"
+
+msgid "Sayfa henüz oluşturulmadı"
+msgstr "Page not created yet"
+
+msgid "Sayfa yolu"
+msgstr "Breadcrumb"
+
+msgid "Sayfalama"
+msgstr "Pagination"
+
+msgid "Sağa hizala"
+msgstr "Align right"
+
+msgid "Serbest görseller"
+msgstr "Free images"
+
+msgid "Serbest lisans"
+msgstr "Free license"
+
+msgid "Serbest lisanslı fotoğraflar — küçükten büyüğe kes, sitende ve projelerinde kullan."
+msgstr "Free-license photos — crop from small to large, use on your site and projects."
+
+msgid "Serbest lisanslı görsel galerisi"
+msgstr "Free-license image gallery"
+
+msgid "Seç"
+msgstr "Select"
+
+msgid "Seçilen görsel ortam kitaplığında bulunamadı."
+msgstr "The selected image was not found in the media library."
+
+msgid "Sistem Raporu"
+msgstr "System Report"
+
+msgid "Site dili"
+msgstr "Site language"
+
+msgid "Site ön yüzü (Ayarlar > Okuma)"
+msgstr "Site front page (Settings > Reading)"
+
+msgid "Sola hizala"
+msgstr "Align left"
+
+msgid "Son düzenlemeler"
+msgstr "Recent edits"
+
+msgid "Son maddeler"
+msgstr "Latest articles"
+
+msgid "Sonraki"
+msgstr "Next"
+
+msgid "Sonraki video →"
+msgstr "Next video →"
+
+msgid "Sonuç"
+msgstr "Result"
+
+msgid "Sonuç bulunamadı"
+msgstr "No results found"
+
+msgid "Sosyal"
+msgstr "Social"
+
+msgid "Sosyal Bağlantılar"
+msgstr "Social Links"
+
+msgid "Sosyal bağlantı ekle"
+msgstr "Add social link"
+
+msgid "Sosyal bağlantılar kaydedildi."
+msgstr "Social links saved."
+
+msgid "Sosyal bağlantıları kaydet"
+msgstr "Save social links"
+
+msgid "Sosyal gezinme"
+msgstr "Social navigation"
+
+msgid "Sosyal gönderi karakter sınırı"
+msgstr "Social post character limit"
+
+msgid "Sosyal gönderiler için karakter sınırı (Mastodon varsayılanı 500)."
+msgstr "Character limit for social posts (Mastodon default is 500)."
+
+msgid "Sosyal gönderisi %d karakteri aşamaz."
+msgstr "A social post cannot exceed %d characters."
+
+msgid "Sosyal içerik tipi"
+msgstr "Social post type"
+
+msgid "Sosyal portal"
+msgstr "Social portal"
+
+msgid "Sosyal portal sayfa şablonu (yedek)"
+msgstr "Social portal page template (backup)"
+
+msgid "Sosyal vurgusu"
+msgstr "Social accent"
+
+msgid "Sunucu ve tema ortamının anlık durumu."
+msgstr "Live status of the server and theme environment."
+
+msgid "Sürüm"
+msgstr "Version"
+
+msgid "Tablo (3×3)"
+msgstr "Table (3×3)"
+
+msgid "Tam 128×128 px boyutunda olmalıdır; yalnızca animasyonlu GIF, WebP ve JPEG XL (.jxl / .jpxl) kabul edilir."
+msgstr "Must be exactly 128×128 px; only animated GIF, WebP and JPEG XL (.jxl / .jpxl) are accepted."
+
+msgid "Tam boyut indir"
+msgstr "Download full size"
+
+msgid "Taslak kaydedildi."
+msgstr "Draft saved."
+
+msgid "Taslak kaydet"
+msgstr "Save draft"
+
+msgid "Tekil fotoğraf şablonu (tam boyut + lisans)"
+msgstr "Single photo template (full size + license)"
+
+msgid "Tekil madde şablonu (içindekiler + önceki/sonraki)"
+msgstr "Single article template (table of contents + prev/next)"
+
+msgid "Tekil sosyal gönderisi şablonu"
+msgstr "Single social post template"
+
+msgid "Tekil video şablonu (koyu tema, youtube-nocookie)"
+msgstr "Single video template (dark theme, youtube-nocookie)"
+
+msgid "Tema Ayarları"
+msgstr "Theme Settings"
+
+msgid "Tema Tercüme"
+msgstr "Theme Translation"
+
+msgid "Tema bağımsız çalışır; zorunlu eklenti yok. Etkin eklentiler ve öneriler aşağıda."
+msgstr "The theme works independently; no required plugins. Active plugins and recommendations below."
+
+msgid "Tema dizgeleri Türkçe yazılmıştır; İngilizce çeviri paketiyle gelir. Diğer diller için .po/.mo üretebilirsiniz."
+msgstr "Theme strings are written in Turkish; an English translation ships with the package. You can produce .po/.mo files for other languages."
+
+msgid "Tema modülleri"
+msgstr "Theme modules"
+
+msgid "Tema sürümü"
+msgstr "Theme version"
+
+msgid "Tema tüm modülleriyle kendi içinde çalışır; ek eklenti gerekmez."
+msgstr "The theme works out of the box with all its modules; no extra plugin needed."
+
+msgid "Tema şablon dosyaları ve kullanım durumları. Sayfa şablonları Yaz > Sayfa > Şablon seçiminden atanır."
+msgstr "Theme template files and their usage. Page templates are assigned under Pages > Add New > Template."
+
+msgid "Tüm Hakları Saklıdır."
+msgstr "All Rights Reserved."
+
+msgid "Tüm gönderiler"
+msgstr "All posts"
+
+msgid "Tüm sonuçları gör"
+msgstr "See all results"
+
+msgid "Tüm standart yazılar"
+msgstr "All standard posts"
+
+msgid "Uma Panel"
+msgstr "Uma Panel"
+
+msgid "Uma Panel — Hoşgeldiniz"
+msgstr "Uma Panel — Welcome"
+
+msgid "Varsayılan boyut"
+msgstr "Default size"
+
+msgid "Varsayılan yazı tipi"
+msgstr "Default font"
+
+msgid "Vazgeç"
+msgstr "Cancel"
+
+msgid "Veri tabanı"
+msgstr "Database"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video Kategorileri"
+msgstr "Video Categories"
+
+msgid "Video adresi (YouTube/Vimeo)"
+msgstr "Video URL (YouTube/Vimeo)"
+
+msgid "Video ara"
+msgstr "Search videos"
+
+msgid "Video bulunamadı."
+msgstr "No videos found."
+
+msgid "Video içerik tipi"
+msgstr "Video post type"
+
+msgid "Video kategorileri"
+msgstr "Video categories"
+
+msgid "Video kategorisi"
+msgstr "Video category"
+
+msgid "Video keşfet"
+msgstr "Discover videos"
+
+msgid "Video portalı"
+msgstr "Video portal"
+
+msgid "Video portalı sayfa şablonu (yedek)"
+msgstr "Video portal page template (backup)"
+
+msgid "Video vurgusu"
+msgstr "Video accent"
+
+msgid "Videolar"
+msgstr "Videos"
+
+msgid "Videoyu düzenle"
+msgstr "Edit video"
+
+msgid "Videoyu görüntüle"
+msgstr "View video"
+
+msgid "Virgülle ayırın: tarih, coğrafya…"
+msgstr "Separate with commas: history, geography…"
+
+msgid "Vurgu rengi"
+msgstr "Highlight color"
+
+msgid "WP bellek sınırı"
+msgstr "WP memory limit"
+
+msgid "WebP üretimi durumu"
+msgstr "WebP generation status"
+
+msgid "Wikipedia tarzı madde düzeni, içindekiler tablosu, rastgele madde bağlantısı."
+msgstr "Wikipedia-style article layout, table of contents, random article link."
+
+msgid "WordPress içe aktarıcı eklentisi etkin değil"
+msgstr "The WordPress importer plugin is not active"
+
+msgid "WordPress sürümü"
+msgstr "WordPress version"
+
+msgid "Yalnızca animasyonlu GIF, WebP ve JPEG XL (.jxl / .jpxl) kabul edilir."
+msgstr "Only animated GIF, WebP and JPEG XL (.jxl / .jpxl) are accepted."
+
+msgid "Yatay çizgi"
+msgstr "Horizontal rule"
+
+msgid "Yayınla"
+msgstr "Publish"
+
+msgid "Yazar"
+msgstr "Author"
+
+msgid "Yazar hover kartı (onaylı yazar rozeti, bilgi, web bağlantısı)"
+msgstr "Author hover card (verified badge, info, website link)"
+
+msgid "Yazar hover kartında onaylı yazar simgesi görünsün."
+msgstr "Show the verified author icon in the author hover card."
+
+msgid "Yazarken anında öneri: REST tabanlı canlı arama paneli."
+msgstr "Instant suggestions while typing: REST-based live search panel."
+
+msgid "Yazarken otomatik dönüşür:"
+msgstr "Converts automatically while typing:"
+
+msgid "Yazdır"
+msgstr "Print"
+
+msgid "Yazı boyutu"
+msgstr "Font size"
+
+msgid "Yazı rengi"
+msgstr "Text color"
+
+msgid "Yazı tipi"
+msgstr "Font family"
+
+msgid "Yazım Editörü"
+msgstr "Writing Editor"
+
+msgid "Yazım Editörü sayfa şablonu (Docs tarzı araç çubuğu)"
+msgstr "Writing Editor page template (Docs-style toolbar)"
+
+msgid "Yazım Editörünü aç"
+msgstr "Open Writing Editor"
+
+msgid "Yazım editörü"
+msgstr "Writing editor"
+
+msgid "Yazım editörünün varsayılan yazı tipi, boyutu ve yerel taslak aralığı."
+msgstr "Default font, size and local draft interval of the writing editor."
+
+msgid "Yazın"
+msgstr "Type"
+
+msgid "Yedek"
+msgstr "Backup"
+
+msgid "Yedek: /foto arşivi etkin"
+msgstr "Backup: the /foto archive is active"
+
+msgid "Yedek: /sosyal arşivi etkin"
+msgstr "Backup: the /sosyal archive is active"
+
+msgid "Yedek: /video arşivi etkin"
+msgstr "Backup: the /video archive is active"
+
+msgid "Yeni belge"
+msgstr "New document"
+
+msgid "Yeni fotoğraf"
+msgstr "New photo"
+
+msgid "Yeni fotoğraf ekle"
+msgstr "Add new photo"
+
+msgid "Yeni gönderi"
+msgstr "New post"
+
+msgid "Yeni gönderi ekle"
+msgstr "Add new post"
+
+msgid "Yeni video"
+msgstr "New video"
+
+msgid "Yeni video ekle"
+msgstr "Add new video"
+
+msgid "Yeniden yaz (flush)"
+msgstr "Flush rewrite rules"
+
+msgid "Yerel taslak aralığı (saniye)"
+msgstr "Local draft interval (seconds)"
+
+msgid "Yerel taslak bulunamadı."
+msgstr "No local draft found."
+
+msgid "Yerel taslak bulundu"
+msgstr "Local draft found"
+
+msgid "Yerel taslak hazır"
+msgstr "Local draft ready"
+
+msgid "Yerel taslak kaydedildi"
+msgstr "Local draft saved"
+
+msgid "Yerel taslağı geri yükle"
+msgstr "Restore local draft"
+
+msgid "Yetkiniz yok"
+msgstr "You are not allowed"
+
+msgid "Yinele"
+msgstr "Redo"
+
+msgid "Yok"
+msgstr "Not available"
+
+msgid "Yoksay"
+msgstr "Dismiss"
+
+msgid "Yönetici"
+msgstr "Administrator"
+
+msgid "Yükle"
+msgstr "Upload"
+
+msgid "Yüklendi"
+msgstr "Loaded"
+
+msgid "Yüklenemedi"
+msgstr "Not loaded"
+
+msgid "ZipArchive durumu"
+msgstr "ZipArchive status"
+
+msgid "bilgiport-demo-icerik.xml dosyasını Araçlar > İçe Aktar > WordPress üzerinden içe aktarabilirsiniz."
+msgstr "You can import the bilgiport-demo-icerik.xml file via Tools > Import > WordPress."
+
+msgid "dk okuma"
+msgstr "min read"
+
+msgid "düzenlendi: %s"
+msgstr "edited: %s"
+
+msgid "fotoğraf"
+msgstr "photos"
+
+msgid "gönderi"
+msgstr "posts"
+
+msgid "görüntüleme"
+msgstr "views"
+
+msgid "karakter"
+msgstr "characters"
+
+msgid "katkıda bulunan"
+msgstr "contributors"
+
+msgid "kelime"
+msgstr "words"
+
+msgid "madde"
+msgstr "articles"
+
+msgid "video"
+msgstr "videos"
+
+msgid "© %s"
+msgstr "© %s"
+
+msgid "Çeviri dosyası"
+msgstr "Translation file"
+
+msgid "Çeviri yük durumu"
+msgstr "Translation load status"
+
+msgid "Çöpte fotoğraf yok."
+msgstr "No photos in trash."
+
+msgid "Çöpte gönderi yok."
+msgstr "No posts in trash."
+
+msgid "Çöpte video yok."
+msgstr "No videos in trash."
+
+msgid "Önceden biçimli"
+msgstr "Preformatted"
+
+msgid "Önceki"
+msgstr "Previous"
+
+msgid "Önceki / Sonraki"
+msgstr "Previous / Next"
+
+msgid "Öne çıkan görsel"
+msgstr "Featured image"
+
+msgid "Öne çıkan görsel seçildi"
+msgstr "Featured image selected"
+
+msgid "Öneri"
+msgstr "Recommendation"
+
+msgid "Özel karakterler"
+msgstr "Special characters"
+
+msgid "Özellik anahtarları, bölüm vurgu renkleri ve sosyal karakter sınırı. Customizer ile aynı değerler paylaşılır."
+msgstr "Feature toggles, section accent colors and the social character limit. Values are shared with the Customizer."
+
+msgid "Özellikler"
+msgstr "Features"
+
+msgid "Özet"
+msgstr "Excerpt"
+
+msgid "Üst simge"
+msgstr "Superscript"
+
+msgid "Üstü çizili"
+msgstr "Strikethrough"
+
+msgid "İki yana yasla"
+msgstr "Justify"
+
+msgid "İlgili etiketler"
+msgstr "Related tags"
+
+msgid "İndir"
+msgstr "Download"
+
+msgid "İsteğe bağlı kısa özet…"
+msgstr "Optional short excerpt…"
+
+msgid "İtalik metin"
+msgstr "Italic text"
+
+msgid "İzle"
+msgstr "Watch"
+
+msgid "İzlemeye hazır videolar — kategori filtreleriyle keşfet. YouTube bağlantıları gizlilik odaklı (youtube-nocookie) olarak gömülür."
+msgstr "Videos ready to watch — discover with category filters. YouTube links are embedded privacy-first (youtube-nocookie)."
+
+msgid "İçe aktarıcüyü aç"
+msgstr "Open importer"
+
+msgid "İçerik"
+msgstr "Content"
+
+msgid "İçerik boş görünüyor."
+msgstr "Content looks empty."
+
+msgid "İçerik incelemeye gönderildi."
+msgstr "Content sent for review."
+
+msgid "İçerik tipi arşivleri ve taksonomiler"
+msgstr "Post type archives and taxonomies"
+
+msgid "İçerik türü"
+msgstr "Content type"
+
+msgid "İçerik yayınlandı."
+msgstr "Content published."
+
+msgid "İçeriklerde Önceki / Sonraki gezinmesi"
+msgstr "Previous / Next navigation on posts"
+
+msgid "İçeriğe atla"
+msgstr "Skip to content"
+
+msgid "İçindekiler"
+msgstr "Table of contents"
+
+msgid "İşlem başarısız. Tekrar deneyin."
+msgstr "The action failed. Please try again."
+
+msgid "Şablonlar"
+msgstr "Templates"
+
+msgid "← Önceki video"
+msgstr "← Previous video"

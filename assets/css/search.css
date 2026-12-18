@@ -1,0 +1,248 @@
+/* =========================================================
+   BilgiPort — Arama bölümü (Brave Search esintili)
+   ========================================================= */
+
+/* ---- Boş arama kahramanı ---- */
+.bp-search-hero {
+	text-align: center;
+	padding: 76px 20px 60px;
+	max-width: 760px;
+	margin: 0 auto;
+}
+
+.bp-search-hero__logo {
+	font-size: clamp(34px, 6vw, 52px);
+	font-weight: 800;
+	letter-spacing: -1px;
+	color: var(--bp-search-accent);
+	margin: 0 0 10px;
+}
+
+.bp-search-hero__tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--bp-muted);
+	font-size: 14.5px;
+	margin: 0 0 28px;
+}
+
+.bp-search-hero__form {
+	max-width: 620px;
+	margin: 0 auto;
+}
+
+.bp-search-hero .bp-portal-chips {
+	justify-content: center;
+	margin-top: 26px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+/* ---- Arama formu (hap) ---- */
+.bp-searchform {
+	display: flex;
+	align-items: center;
+	position: relative;
+}
+
+.bp-searchform__input {
+	width: 100%;
+	padding: 12px 50px 12px 20px;
+	border: 2px solid var(--bp-line);
+	border-radius: 999px;
+	background: var(--bp-card);
+	color: var(--bp-ink);
+	font-size: 15px;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+	appearance: none;
+}
+
+.bp-searchform__input:focus {
+	border-color: var(--bp-search-accent);
+	box-shadow: 0 0 0 4px rgba(251, 84, 43, 0.12);
+	outline: none;
+}
+
+.bp-searchform__btn {
+	position: absolute;
+	right: 7px;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 36px;
+	height: 36px;
+	border: 0;
+	border-radius: 50%;
+	background: var(--bp-search-accent);
+	color: #fff;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	transition: filter 0.15s ease;
+}
+
+.bp-searchform__btn:hover {
+	filter: brightness(1.08);
+}
+
+/* ---- Sonuç sayfası ---- */
+.bp-search-results {
+	max-width: 1080px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+.bp-search-results__head {
+	position: sticky;
+	top: 60px;
+	z-index: 30;
+	background: var(--bp-bg);
+	padding: 12px 0 14px;
+	border-bottom: 1px solid var(--bp-line);
+}
+
+.bp-search-results__form {
+	max-width: 640px;
+}
+
+.bp-search-results__form .bp-searchform__input {
+	padding: 9px 46px 9px 16px;
+	font-size: 14.5px;
+}
+
+.bp-search-results__form .bp-searchform__btn {
+	width: 32px;
+	height: 32px;
+}
+
+.bp-search-results__count {
+	font-size: 13px;
+	color: var(--bp-muted);
+	margin: 10px 2px 0;
+}
+
+.bp-search-results__count strong {
+	color: var(--bp-search-accent);
+}
+
+.bp-search-results__body {
+	display: grid;
+	grid-template-columns: 1fr 300px;
+	gap: 30px;
+	margin-top: 18px;
+	align-items: start;
+}
+
+/* ---- Sonuç listesi ---- */
+.bp-search-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	max-width: 640px;
+}
+
+.bp-search-item {
+	padding: 16px 0;
+	border-bottom: 1px solid var(--bp-line);
+}
+
+.bp-search-item__crumb {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+	font-size: 12.5px;
+	color: var(--bp-muted);
+	margin-bottom: 6px;
+}
+
+.bp-search-badge {
+	font-size: 10.5px;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	padding: 2px 9px;
+	border-radius: 999px;
+	color: #fff;
+}
+
+.bp-search-badge--post {
+	background: var(--bp-enc-accent);
+}
+
+.bp-search-badge--video {
+	background: var(--bp-video-accent);
+}
+
+.bp-search-badge--photo {
+	background: var(--bp-gallery-accent);
+}
+
+.bp-search-badge--status {
+	background: var(--bp-social-accent);
+}
+
+.bp-search-badge--page {
+	background: #6b7280;
+}
+
+.bp-search-item__title {
+	font-size: 18px;
+	margin: 0 0 4px;
+	line-height: 1.35;
+}
+
+.bp-search-item__title a {
+	color: var(--bp-link);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.bp-search-item__title a:hover {
+	text-decoration: underline;
+}
+
+.bp-search-item__snippet {
+	font-size: 14px;
+	color: var(--bp-muted);
+	margin: 0 0 6px;
+	line-height: 1.6;
+}
+
+.bp-search-item__meta {
+	display: flex;
+	gap: 8px;
+	font-size: 12.5px;
+	color: var(--bp-muted);
+}
+
+.bp-search-side {
+	min-width: 0;
+}
+
+.bp-search-side .bp-portal-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+/* Vurgulama */
+mark {
+	background: rgba(251, 84, 43, 0.18);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 3px;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 860px) {
+	.bp-search-results__body {
+		grid-template-columns: 1fr;
+	}
+
+	.bp-search-results__head {
+		top: 56px;
+	}
+}

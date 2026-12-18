@@ -1,0 +1,489 @@
+/* =========================================================
+   BilgiPort — Ansiklopedi bölümü (Wikipedia/Grokipedia esintili)
+   Ana sayfa, tekil madde, arşiv ve 404
+   ========================================================= */
+
+/* ---- Ana sayfa kahraman alanı ---- */
+.bp-front {
+	max-width: var(--bp-max);
+	margin: 0 auto;
+	padding: 0 20px 40px;
+}
+
+.bp-hero {
+	text-align: center;
+	padding: 44px 0 30px;
+}
+
+.bp-hero__title {
+	font-size: clamp(30px, 5vw, 44px);
+	font-weight: 800;
+	letter-spacing: -0.5px;
+	margin: 0 0 10px;
+}
+
+.bp-hero__sub {
+	max-width: 620px;
+	margin: 0 auto 24px;
+	color: var(--bp-muted);
+	font-size: 16.5px;
+}
+
+.bp-hero__search {
+	max-width: 560px;
+	margin: 0 auto;
+}
+
+.bp-hero__search .bp-searchform__input {
+	padding: 14px 54px 14px 22px;
+	font-size: 16px;
+	border: 2px solid var(--bp-line);
+	border-radius: 999px;
+	transition: border-color 0.15s ease;
+}
+
+.bp-hero__search .bp-searchform__input:focus {
+	border-color: var(--bp-accent);
+}
+
+.bp-hero__search .bp-searchform {
+	position: relative;
+}
+
+.bp-hero__search .bp-searchform__btn {
+	position: absolute;
+	right: 8px;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 40px;
+	height: 40px;
+	border: 0;
+	border-radius: 50%;
+	background: var(--bp-accent);
+	color: #fff;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.bp-hero__stats {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 6px 22px;
+	list-style: none;
+	margin: 22px 0 0;
+	padding: 0;
+	font-size: 13.5px;
+	color: var(--bp-muted);
+}
+
+.bp-hero__stats strong {
+	color: var(--bp-ink);
+	font-size: 15px;
+}
+
+/* ---- Portal kartları ---- */
+.bp-portals {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 14px;
+	margin: 10px 0 30px;
+}
+
+.bp-portal-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 6px;
+	padding: 18px;
+	background: var(--bp-card);
+	border: 1px solid var(--bp-line);
+	border-radius: var(--bp-radius);
+	text-decoration: none;
+	color: var(--bp-ink);
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bp-portal-card:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--bp-shadow);
+	text-decoration: none;
+}
+
+.bp-portal-card__icon {
+	width: 40px;
+	height: 40px;
+	border-radius: var(--bp-radius-sm);
+	color: #fff;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 4px;
+}
+
+.bp-portal-card__title {
+	font-size: 15px;
+	font-weight: 800;
+}
+
+.bp-portal-card__desc {
+	font-size: 12.5px;
+	color: var(--bp-muted);
+}
+
+/* ---- Ana sayfa ızgarası ---- */
+.bp-front__grid {
+	display: grid;
+	grid-template-columns: 1fr 340px;
+	gap: 24px;
+	align-items: start;
+}
+
+.bp-front__main {
+	min-width: 0;
+}
+
+/* ---- Günün maddesi ---- */
+.bp-featured {
+	display: grid;
+	grid-template-columns: 280px 1fr;
+	gap: 18px;
+	align-items: start;
+}
+
+.bp-featured__thumb img {
+	width: 100%;
+	height: auto;
+	border-radius: var(--bp-radius-sm);
+	display: block;
+}
+
+.bp-featured__body h3 {
+	font-size: 20px;
+	margin: 0 0 8px;
+}
+
+.bp-featured__body h3 a {
+	color: var(--bp-ink);
+	text-decoration: none;
+}
+
+.bp-featured__body h3 a:hover {
+	color: var(--bp-link);
+	text-decoration: underline;
+}
+
+.bp-featured__body p {
+	color: var(--bp-muted);
+	font-size: 15px;
+}
+
+/* ---- Popüler maddeler (Grokipedia tarzı numaralı liste) ---- */
+.bp-numbered {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	counter-reset: bp-popular;
+}
+
+.bp-numbered li {
+	counter-increment: bp-popular;
+	display: flex;
+	align-items: baseline;
+	gap: 12px;
+	padding: 9px 0;
+	border-bottom: 1px solid var(--bp-line);
+	font-size: 14.5px;
+}
+
+.bp-numbered li:last-child {
+	border-bottom: 0;
+}
+
+.bp-numbered li::before {
+	content: counter(bp-popular);
+	font-size: 16px;
+	font-weight: 800;
+	color: var(--bp-accent);
+	min-width: 26px;
+}
+
+.bp-numbered a {
+	color: var(--bp-ink);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.bp-numbered a:hover {
+	color: var(--bp-link);
+	text-decoration: underline;
+}
+
+.bp-numbered__meta {
+	margin-left: auto;
+	font-size: 12px;
+	color: var(--bp-muted);
+	white-space: nowrap;
+}
+
+.bp-rows .bp-row__modified {
+	display: block;
+	font-size: 11.5px;
+	color: var(--bp-muted);
+	margin-top: -4px;
+}
+
+/* ---- Biliyor musunuz? / kategoriler / hızlı bağlantılar ---- */
+.bp-know-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+}
+
+.bp-know-list li {
+	padding: 8px 0 8px 16px;
+	border-bottom: 1px dashed var(--bp-line);
+	position: relative;
+}
+
+.bp-know-list li::before {
+	content: "›";
+	position: absolute;
+	left: 0;
+	color: var(--bp-accent);
+	font-weight: 800;
+}
+
+.bp-know-list li:last-child {
+	border-bottom: 0;
+}
+
+.bp-know-list a {
+	color: var(--bp-ink);
+	text-decoration: none;
+}
+
+.bp-know-list a:hover {
+	color: var(--bp-link);
+	text-decoration: underline;
+}
+
+.bp-cat-index {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	columns: 2;
+	column-gap: 22px;
+	font-size: 14px;
+}
+
+.bp-cat-index li {
+	padding: 6px 0;
+	border-bottom: 1px dashed var(--bp-line);
+	display: flex;
+	justify-content: space-between;
+	gap: 8px;
+	break-inside: avoid;
+}
+
+.bp-cat-index a {
+	color: var(--bp-ink);
+	text-decoration: none;
+}
+
+.bp-cat-index a:hover {
+	color: var(--bp-link);
+	text-decoration: underline;
+}
+
+.bp-cat-index__count {
+	color: var(--bp-muted);
+	font-size: 12px;
+}
+
+.bp-quick-links {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+}
+
+.bp-quick-links li {
+	padding: 5px 0;
+}
+
+.bp-quick-links a {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--bp-ink);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.bp-quick-links a:hover {
+	color: var(--bp-link);
+}
+
+.bp-quick-links svg {
+	color: var(--bp-accent);
+}
+
+
+/* ---- Tekil madde ---- */
+.bp-article {
+	max-width: var(--bp-article);
+	margin: 0 auto;
+	padding: 6px 20px 40px;
+}
+
+.bp-article .bp-breadcrumb {
+	padding: 0;
+	margin: 10px auto 0;
+	max-width: 100%;
+}
+
+.bp-article__wrap {
+	background: var(--bp-card);
+	border: 1px solid var(--bp-line);
+	border-radius: var(--bp-radius);
+	padding: 30px 34px 26px;
+	box-shadow: var(--bp-shadow);
+}
+
+.bp-article__title {
+	font-family: var(--bp-serif);
+	font-size: clamp(28px, 4.6vw, 40px);
+	font-weight: 700;
+	line-height: 1.2;
+	margin: 0 0 10px;
+	border-bottom: 1px solid var(--bp-line);
+	padding-bottom: 14px;
+}
+
+.bp-article__head .bp-meta {
+	margin-bottom: 6px;
+}
+
+.bp-article__figure {
+	margin: 0 0 18px;
+}
+
+.bp-article__figure img {
+	border-radius: var(--bp-radius-sm);
+	width: 100%;
+	height: auto;
+}
+
+@media (min-width: 1000px) {
+	.bp-article__figure {
+		float: right;
+		width: 340px;
+		margin: 4px 0 16px 22px;
+	}
+}
+
+.bp-article__body {
+	font-family: var(--bp-serif);
+	font-size: 17px;
+	line-height: 1.8;
+}
+
+.bp-article__body h2,
+.bp-article__body h3,
+.bp-article__body h4 {
+	font-family: var(--bp-serif);
+	border-bottom: 1px solid var(--bp-line);
+	padding-bottom: 4px;
+	scroll-margin-top: 90px;
+}
+
+/* İçindekiler (Wikipedia tarzı) */
+.bp-toc {
+	float: right;
+	width: 260px;
+	margin: 0 0 16px 22px;
+	padding: 14px 18px;
+	background: var(--bp-soft);
+	border: 1px solid var(--bp-line);
+	border-radius: var(--bp-radius-sm);
+	font-family: var(--bp-sans);
+}
+
+.bp-toc h2 {
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	margin: 0 0 8px;
+	color: var(--bp-muted);
+	border: 0;
+	padding: 0;
+}
+
+.bp-toc ol {
+	margin: 0;
+	padding-left: 20px;
+	font-size: 13.5px;
+}
+
+.bp-toc a {
+	color: var(--bp-link);
+	text-decoration: none;
+}
+
+.bp-toc a:hover {
+	text-decoration: underline;
+}
+
+.bp-article__footer {
+	border-top: 1px solid var(--bp-line);
+	margin-top: 26px;
+	padding-top: 16px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 16px;
+	font-size: 13.5px;
+	color: var(--bp-muted);
+}
+
+.bp-article__cats a {
+	color: var(--bp-link);
+}
+
+
+
+
+/* ---- Responsive ---- */
+@media (max-width: 1000px) {
+	.bp-front__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.bp-featured {
+		grid-template-columns: 1fr;
+	}
+
+	.bp-toc {
+		float: none;
+		width: 100%;
+		margin: 0 0 16px;
+	}
+}
+
+@media (max-width: 640px) {
+	.bp-hero {
+		padding: 30px 0 22px;
+	}
+
+	.bp-article__wrap {
+		padding: 22px 18px;
+	}
+
+	.bp-cat-index {
+		columns: 1;
+	}
+}
